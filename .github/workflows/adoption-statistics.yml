@@ -1,0 +1,40 @@
+name: Adoption statistics
+on:
+  push:
+    paths:
+      - '.github/workflows/adoption-statistics.yml'
+  schedule:
+    - cron: '45 10 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Collect public release asset counts
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh api --paginate --slurp "repos/$GITHUB_REPOSITORY/releases?per_page=100" > releases.json
+          gh api "repos/$GITHUB_REPOSITORY" > repo.json
+          python3 - <<'PY'
+          import json, os, datetime
+          releases = [r for page in json.load(open('releases.json')) for r in page if not r['draft']]
+          repo = json.load(open('repo.json'))
+          lines = ['# GDN adoption statistics', '', 'UTC: ' + datetime.datetime.now(datetime.timezone.utc).isoformat(), '', '| Release | Asset | Downloads |', '|---|---|---:|']
+          total = 0
+          for r in releases:
+              for a in r['assets']:
+                  n = a['download_count']
+                  total += n
+                  lines.append(f"| {r['tag_name']} | {a['name']} | {n} |")
+          lines += ['', f'Total uploaded asset downloads: {total}', f"Stars: {repo['stargazers_count']}", f"Forks: {repo['forks_count']}", '', 'Includes internal downloads and repeated downloads; not unique users. Excludes auto-generated source archives. Internal downloads must be reconciled separately; external count is not inferred.']
+          report = '\n'.join(lines)
+          print(report)
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as f:
+              f.write(report + '\n')
+          PY
