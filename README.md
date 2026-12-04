@@ -1,16 +1,35 @@
 # GDN | Your tools. Your choice.
 
+**A free, open-source engineering verification option for AI-assisted software development.**
+
 **Phase One developer preview, v0.4.5rc11. Not for production use.**
 
-GDN is an open-source Python engineering verification tool for AI-assisted software development. It coordinates scoped engineering changes, configured checks, separate review, bounded repair and an evidence trail. It does not publish upstream changes automatically. Human approval remains mandatory.
+You don't need to replace your existing development tools to improve how you verify software.
 
-## An additional option, not a replacement
+GDN is a Python tool that coordinates scoped engineering changes, configured checks, separate review, bounded repair and an evidence trail. Human approval remains mandatory before upstream publication; GDN does not publish upstream changes automatically.
 
-GDN is free and open source (Apache-2.0). Keep the development tools you already trust and evaluate GDN where it fits your workflow. There is no GDN subscription, mandatory registration or activation. External model providers may charge separately.
+## Why consider GDN?
 
-OC Labs aims to reduce unnecessary computational work while preserving verification quality and human authority. We measure progress against defined internal baselines, not assumed competitor performance. Comparative efficiency figures will be published with their methodology, workload, version and limitations when supported by reproducible evidence.
+- Free and open source under Apache-2.0.
+- No GDN subscription, mandatory registration or activation.
+- An additional option for existing engineering workflows.
+- Separate verification and evidence-based acceptance.
+- Bounded repair and transparent engineering records.
+- Human authority over engineering decisions and publication.
 
-Explore the [published engineering evidence](https://github.com/timothyanderson096-ocdealcheck/gdn-engineering-benchmarks) for historical GDN-method experiments. These are not standalone-release performance guarantees.
+## Engineering evidence
+
+In seven published controlled engineering cases, the GDN method produced six verified repairs, compared with three using a matched single-agent baseline.
+
+Explore the [published engineering evidence](https://github.com/timothyanderson096-ocdealcheck/gdn-engineering-benchmarks). These historical method experiments are limited to the documented conditions and do not establish universal performance or independently validate the standalone release.
+
+## Our development objectives
+
+OC Labs aims to reduce unnecessary computational work while maintaining verification quality and human authority. Improvements are measured against defined internal baselines. Comparative efficiency figures will be published with their methodology, workload, version and limitations when supported by reproducible evidence. We do not claim superiority over competing products without supporting comparative evidence.
+
+**Keep your tools. Explore your options. Verify the outcome.**
+
+External AI provider charges may apply.
 
 ## Distribution
 
