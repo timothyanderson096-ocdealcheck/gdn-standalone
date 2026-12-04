@@ -1,8 +1,16 @@
-# GDN | engineering verification without unnecessary friction
+# GDN | Your tools. Your choice.
 
 **Phase One developer preview, v0.4.5rc11. Not for production use.**
 
 GDN is an open-source Python engineering verification tool for AI-assisted software development. It coordinates scoped engineering changes, configured checks, separate review, bounded repair and an evidence trail. It does not publish upstream changes automatically. Human approval remains mandatory.
+
+## An additional option, not a replacement
+
+GDN is free and open source (Apache-2.0). Keep the development tools you already trust and evaluate GDN where it fits your workflow. There is no GDN subscription, mandatory registration or activation. External model providers may charge separately.
+
+OC Labs aims to reduce unnecessary computational work while preserving verification quality and human authority. We measure progress against defined internal baselines, not assumed competitor performance. Comparative efficiency figures will be published with their methodology, workload, version and limitations when supported by reproducible evidence.
+
+Explore the [published engineering evidence](https://github.com/timothyanderson096-ocdealcheck/gdn-engineering-benchmarks) for historical GDN-method experiments. These are not standalone-release performance guarantees.
 
 ## Distribution
 
