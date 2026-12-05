@@ -31,6 +31,14 @@ OC Labs aims to reduce unnecessary computational work while maintaining verifica
 
 External AI provider charges may apply.
 
+## Hybrid V1 research update — 5 December 2026
+
+Our offline folder-guided hybrid prototype reduced serialized request data by **59.35% across 15 synthetic workloads**, reaching **59.44%** on the hard workload group. Local prototype CPU time fell **44.49%** overall; all 93 fixed-candidate fixture checks passed. The prototype retains separate creator/verifier routing and a human publication gate in its design.
+
+These results compare against a simplified mock controller, not the released GDN engine or live AI inference. They do not establish total AI computational, financial, or end-to-end time savings. The 50% validated computational savings target remains open.
+
+[Read the benchmark results, methodology and limitations](https://github.com/timothyanderson096-ocdealcheck/gdn-engineering-benchmarks/blob/main/evidence/2026-12-05-hybrid-v1-prototype.md).
+
 ## Distribution
 
 Download the verified assets from [GDN Phase One v0.4.5rc11](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc11):
