@@ -1,0 +1,81 @@
+{
+  "version": "0.4.5rc11",
+  "demonstration": "SCRIPTED_NOT_AI",
+  "inference_performed": false,
+  "baseline-checks": {
+    "checks": {
+      "remainder": {
+        "exit": 1,
+        "observed": "FAIL: remainder"
+      },
+      "controls": {
+        "exit": 0,
+        "observed": "PASS: controls"
+      }
+    }
+  },
+  "attempt-01": {
+    "checks": {
+      "remainder": {
+        "exit": 0,
+        "observed": "PASS: remainder"
+      },
+      "controls": {
+        "exit": 0,
+        "observed": "PASS: controls"
+      }
+    },
+    "review": {
+      "disposition": "REJECT",
+      "summary": "Positive-integer validation changed.",
+      "findings": [
+        {
+          "concern": "bool is a subclass of int, so this permits True as a batch size.",
+          "path": "batching.py",
+          "suggested_check": "Assert a boolean batch size raises ValueError, as on baseline."
+        }
+      ]
+    }
+  },
+  "attempt-02": {
+    "checks": {
+      "remainder": {
+        "exit": 0,
+        "observed": "PASS: remainder"
+      },
+      "controls": {
+        "exit": 0,
+        "observed": "PASS: controls"
+      }
+    },
+    "review": {
+      "disposition": "ACCEPT",
+      "summary": "Scripted acceptance; tests remain mandatory.",
+      "findings": []
+    }
+  },
+  "result": {
+    "status": "AUDIT_CONSISTENT",
+    "candidate_sha256": "b0775379717fe058554ec259a0c38e4490e5bcce9bf4eeecefb14b340301356d",
+    "attempts": 2,
+    "checks_inspected": 6,
+    "worker_receipts_inspected": 7,
+    "publication_authorized": false,
+    "semantic_correctness_established": false,
+    "human_review_required": true
+  },
+  "negative_controls": {
+    "bad-digest": {
+      "status": "BLOCKED",
+      "reason": "ProtocolError: Evidence tree differs from independently retained digest"
+    },
+    "reuse": {
+      "status": "BLOCKED",
+      "reason": "ProtocolError: Demo job directory already exists"
+    },
+    "no-trust": {
+      "status": "BLOCKED",
+      "reason": "ProtocolError: Explicit --trust-job required; review executable code first"
+    }
+  }
+}

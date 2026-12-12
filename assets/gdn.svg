@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-labelledby="title desc">
+  <title id="title">OC Labs · GDN Phase One</title>
+  <desc id="desc">Your tools. Your choice. Two paths converge at a verification check.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".24">
+      <stop stop-color="#081b2b"/><stop offset="1" stop-color="#0d3342"/>
+    </linearGradient>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#558394" fill-opacity=".44"/>
+    </pattern>
+    <linearGradient id="lines"><stop stop-color="#2c6373" stop-opacity="0"/><stop offset=".85" stop-color="#487d8c"/></linearGradient>
+  </defs>
+  <rect width="1100" height="280" rx="20" fill="url(#bg)"/>
+  <rect x="553" y="8" width="536" height="262" rx="18" fill="url(#grid)"/>
+  <g fill="none" stroke-width="4" stroke-linecap="round">
+    <path d="M470 59H647Q671 59 688 76L737 125Q752 140 775 140H905M470 221H645Q670 221 688 203L720 171" stroke="url(#lines)"/>
+    <path d="M527 140H995M620 33H735Q757 33 773 49L809 85M771 231L832 170M971 94L1010 55H1080" stroke="url(#lines)" stroke-width="2"/>
+    <path d="M607 140H682Q700 140 715 155L758 198Q775 215 795 215H840Q863 215 880 198L938 140" stroke="#65b9e4" stroke-width="6"/>
+    <path d="M696 140L761 75Q778 58 800 58H836Q859 58 877 76L941 140H1094" stroke="#65e7c0" stroke-width="6"/>
+    <g fill="#0c2b3c" stroke-width="5">
+      <circle cx="695" cy="140" r="11" stroke="#99bdcb"/>
+      <circle cx="797" cy="58" r="10" stroke="#65e7c0"/>
+      <circle cx="797" cy="215" r="10" stroke="#65b9e4"/>
+    </g>
+  </g>
+  <circle cx="942" cy="140" r="63" fill="#0d3040" stroke="#368c81" stroke-width="2"/>
+  <circle cx="942" cy="140" r="48" fill="#64edc6"/>
+  <path d="M920 141L935 156L965 123" stroke="#082633" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <path fill="#64edc6" fill-rule="evenodd" d="M54 39H76V61H54ZM60 45V55H70V45Z"/>
+    <text x="90" y="60" font-size="27" letter-spacing="2.4" font-weight="700" fill="#65edc7">OC LABS</text>
+    <text x="258" y="60" font-size="25" letter-spacing="2" fill="#bfd5df">PHASE ONE</text>
+    <text x="46" y="179" font-size="131" font-weight="700" letter-spacing="-5" fill="#fff">GDN</text>
+    <text x="53" y="241" font-size="41" font-weight="400" fill="#e7f3f5">Your tools. Your choice.</text>
+  </g>
+</svg>
