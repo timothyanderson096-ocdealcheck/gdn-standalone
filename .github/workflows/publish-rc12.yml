@@ -1,0 +1,30 @@
+name: Publish verified RC12
+on:
+  push:
+    branches: [rc12-release]
+    paths: ['docs/rc12/release-patch.b64']
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Reconstruct and verify exact owner-approved assets
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh release download v0.4.5rc11 --repo "$GITHUB_REPOSITORY" --pattern 'GDN_0.4.5rc11_source.zip'
+          gh api "repos/$GITHUB_REPOSITORY/contents/docs/rc12/release-patch.b64?ref=$GITHUB_SHA" --jq .content | base64 -d | base64 -d | gzip -d > RC12.patch
+          gh api "repos/$GITHUB_REPOSITORY/contents/docs/rc12/rebuild_rc12.py?ref=$GITHUB_SHA" --jq .content | base64 -d > rebuild_rc12.py
+          gh api "repos/$GITHUB_REPOSITORY/contents/docs/rc12/rebuild_wheel.py?ref=$GITHUB_SHA" --jq .content | base64 -d > rebuild_wheel.py
+          python3 rebuild_rc12.py GDN_0.4.5rc11_source.zip RC12.patch GDN_0.4.5rc12_source.zip
+          python3 rebuild_wheel.py GDN_0.4.5rc12_source.zip gdn_standalone-0.4.5rc12-py3-none-any.whl
+          printf '%s\n' '2900ac8b1ceea1030f7e70d649438ca377a609a196f63e008cdafa4fff6e2563  GDN_0.4.5rc12_source.zip' '70d51314493ccf2cc69d64c64e9dcb7072be2f57f983948bd888351f1edd3581  gdn_standalone-0.4.5rc12-py3-none-any.whl' > GDN_0.4.5rc12_SHA256SUMS.txt
+          sha256sum -c GDN_0.4.5rc12_SHA256SUMS.txt
+          if gh release view v0.4.5rc12 --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Existing release; no overwrite'; exit 1
+          fi
+          gh release create v0.4.5rc12 GDN_0.4.5rc12_source.zip gdn_standalone-0.4.5rc12-py3-none-any.whl GDN_0.4.5rc12_SHA256SUMS.txt --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --title "GDN Phase One — RC12" --notes "Free developer preview. RC11-derived file fingerprinting optimisation: 33.79% less CPU on 32 small files; 286 internal tests passed. No demonstrated whole-engine speedup. Read SECURITY.md before use. See the public RC12 benchmark report."
