@@ -31,6 +31,10 @@ The [Quickstart guide](docs/quickstart.md) covers the verified source download, 
 
 **Read [SECURITY.md](SECURITY.md) before running code.** GDN executes candidate code with the job account’s permissions. Use a disposable, non-root Linux VM with external resource limits, no credentials or sensitive mounts, and networking restricted to loopback. GDN relies on the host for isolation. This preview is for evaluation only. External model providers may charge for real jobs.
 
+## RC12 candidate — 14 December 2026
+
+**Same verification, less hashing work.** Our public-source refinement measured 33.79% less CPU for a 32-small-file fingerprinting workload, and passed 286 internal tests. The complete scripted repair did not show a speedup. [Read the candidate results and inspect the engine patch](docs/rc12/README.md). RC11 remains the published download until RC12 release assets are attached and verified.
+
 ## Check the evidence
 
 | Scope | Result |

@@ -1,0 +1,34 @@
+--- a/gdn_agent/core.py
++++ b/gdn_agent/core.py
+@@ -38,18 +38,28 @@
+         h.update(data)
+     if root.is_symlink() or not root.is_dir():
+         raise ProtocolError(f"Not an ordinary source directory: {root}")
+-    for p in sorted(root.rglob("*"), key=lambda p: p.relative_to(root).as_posix()):
++    # Calculate and sort each canonical path once. Reuse a single file-read
++    # buffer across this tree (local to the call, including concurrent checks).
++    # Keep the existing traversal, lstat and per-file SHA-256 contract.
++    entries = sorted((p.relative_to(root).as_posix(), p) for p in root.rglob("*"))
++    buffer = None
++    for relative, p in entries:
+         mode = p.lstat().st_mode
+         if not (stat.S_ISDIR(mode) or stat.S_ISREG(mode)):
+             raise ProtocolError(f"Non-regular source entry: {p}")
+-        put(p.relative_to(root).as_posix().encode("utf-8"))
++        put(relative.encode("utf-8"))
+         if stat.S_ISDIR(mode):
+             put(b"dir")
+         else:
+             put(b"file")
+             put(str(mode & 0o111).encode())
++            if buffer is None:
++                buffer = memoryview(bytearray(2 ** 18))
++            digest = hashlib.sha256()
+             with p.open("rb") as inp:
+-                put(hashlib.file_digest(inp, "sha256").digest())
++                while size := inp.readinto(buffer):
++                    digest.update(buffer[:size])
++            put(digest.digest())
+     return h.hexdigest()
+ 
+ 
