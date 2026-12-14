@@ -25,15 +25,17 @@ The demo uses scripted workers and needs no AI model or API key. GDN records the
 
 ## Try it locally
 
+**New: [RC12 developer preview downloads](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc12).** The existing Quickstart helper below remains pinned to RC11; follow the RC12 source README for RC12.
+
 **Quickstart 1.1** · Phase One developer preview v0.4.5rc11
 
 The [Quickstart guide](docs/quickstart.md) covers the verified source download, offline setup and demo. The optional [Python helper](quickstart.py) checks the release archive, creates a fresh workspace and shows both verdicts from your run. The demo requires Python 3.11+, Git and Linux with working user and PID namespaces.
 
 **Read [SECURITY.md](SECURITY.md) before running code.** GDN executes candidate code with the job account’s permissions. Use a disposable, non-root Linux VM with external resource limits, no credentials or sensitive mounts, and networking restricted to loopback. GDN relies on the host for isolation. This preview is for evaluation only. External model providers may charge for real jobs.
 
-## RC12 candidate — 14 December 2026
+## RC12 released — 14 December 2026
 
-**Same verification, less hashing work.** Our public-source refinement measured 33.79% less CPU for a 32-small-file fingerprinting workload, and passed 286 internal tests. The complete scripted repair did not show a speedup. [Read the candidate results and inspect the engine patch](docs/rc12/README.md). RC11 remains the published download until RC12 release assets are attached and verified.
+**Same verification, less hashing work.** Our public-source refinement measured 33.79% less CPU for a 32-small-file fingerprinting workload, and passed 286 internal tests. The complete scripted repair did not show a speedup. [Read the candidate results and inspect the engine patch](docs/rc12/README.md). **[Download RC12 source ZIP or Python wheel](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc12)** — both release asset SHA-256 digests match the tested packages. RC11 remains available, including its original Quickstart 1.1.
 
 ## Check the evidence
 

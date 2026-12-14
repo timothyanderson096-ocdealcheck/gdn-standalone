@@ -1,4 +1,4 @@
-# GDN Phase One — RC12 candidate results
+# GDN Phase One — RC12 release results
 
 14 December 2026 · OC Labs · Apache-2.0 developer preview
 
@@ -28,7 +28,7 @@ RC12 passed 276 original tests plus ten new integrity tests (286 total). RC11 ha
 
 ## Distribution status
 
-Candidate source ZIP and wheel have been built locally and verified; GitHub release asset attachment is pending. RC11 remains the recommended published download until the new files are attached and checked. No private research code is included.
+The [RC12 developer preview](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc12) is published. The release workflow rebuilt both assets, checked their exact SHA-256 digests, and published the source ZIP, wheel and checksums. GitHub's returned asset digests match the tested packages. RC11 remains available for rollback and its pinned Quickstart 1.1. No private research code is included.
 
 SHA-256:
 - Original RC11 source: `0bf43880fdc62d2ea717b7ce612305e6f136cee92bc9590ff998640d1566a8e5`
