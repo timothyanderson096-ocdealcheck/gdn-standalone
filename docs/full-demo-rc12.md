@@ -1,5 +1,7 @@
 # GDN RC12 · Full demo for AI
 
+**Using the private `.ova` file?** [Copy the Virtual Preview prompt instead](full-demo-virtual.md). Select RC12 on its home screen.
+
 **Copy the whole block below** and paste it into your AI assistant once. It covers the download, setup, example, expected results, evidence check, optional installation and troubleshooting.
 
 Prefer to follow the steps yourself? [Open the RC12 guide](quickstart-rc12.md) · [Switch to RC11](full-demo-rc11.md)

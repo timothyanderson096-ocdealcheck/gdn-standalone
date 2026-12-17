@@ -4,11 +4,13 @@
 
 # Install GDN RC12
 
+> **Check the file first.** This guide uses `GDN_0.4.5rc12_source.zip`. If you have `GDN-Virtual-Preview.ova`, [open the Virtual Preview guide](virtual-preview.md) and select **RC12** there. Linux is included in that file.
+
 Run the release directly from its source ZIP. **Quickstart 1.1 only runs RC11**, including the copy in the RC12 tag. Skip that helper for this guide.
 
 **`0.4.5rc12` · Linux VM · Python 3.11+ · Git**
 
-Try a scripted repair offline. No pip, model or API key required. [Get step-by-step help from your AI assistant](../README.md#get-help-from-an-ai-assistant).
+Try a scripted repair offline without pip, a model or an API key. [Copy the entire RC12 guide for AI](full-demo-rc12.md) or expand **Ask AI** at any step. Paste the text into your chat and wait for one instruction at a time.
 
 [Run the demo](#3-run-the-scripted-demo) · [Install the CLI](#install-the-python-command) · [Troubleshooting](#if-a-step-stops)
 

@@ -1,41 +1,22 @@
 [![OC Labs GDN · Copy the full RC12 demo for AI](assets/gdn-full-demo.svg)](docs/full-demo-rc12.md)
 
-**One paste into your AI assistant.** Open [**RC12**](docs/full-demo-rc12.md) or [**RC11**](docs/full-demo-rc11.md), copy the whole block and paste it into chat. Your assistant can guide you one step at a time.
+**First time here?** GDN tests code changes, records the review and leaves the final decision to you. [See the five-item example](#a-bug-both-tests-missed) on any device, without installing anything.
+
+## Choose your installation
+
+| Your setup | Steps | AI help |
+| --- | --- | --- |
+| New to GDN | [RC12](docs/quickstart-rc12.md) | [Copy RC12 guide](docs/full-demo-rc12.md) |
+| Original release | [RC11](docs/quickstart.md) | [Copy RC11 guide](docs/full-demo-rc11.md) |
+| Private `.ova` file | [Preview](docs/virtual-preview.md) | [Copy preview guide](docs/full-demo-virtual.md) |
+
+**Want a hand?** Choose a link under **AI help**. Copy the whole text block and paste it into your chat for one step at a time. [Unsure where to start?](#get-help-from-an-ai-assistant)
 
 ## Try it locally
 
 [![Install RC12 · New installs](assets/start-rc12.svg)](docs/quickstart-rc12.md) [![Install RC11 · Original release](assets/start-rc11.svg)](docs/quickstart.md)
 
-> **New to GDN?** It checks AI-assisted code changes and saves the evidence. You decide what to ship. [See the example](#a-bug-both-tests-missed) without installing anything, or [ask your AI assistant](#get-help-from-an-ai-assistant) for help with a single step.
-
-<details>
-<summary><strong>Ask AI · Which version should I try?</strong></summary>
-
-Copy the message below and paste it into your AI assistant. Keep private files and passwords out of chat.
-
-```text
-I'm new to OC Labs GDN. Ask what
-device I use. Can I try RC12 in
-a disposable Linux virtual
-machine, or should we start with
-the example? Explain one step at
-a time and wait for me.
-
-RC12 is recommended for new
-users. RC11 reproduces the
-original demo. Both need a
-disposable non-root Linux VM
-with Python 3.11+, Git and
-working user and PID namespaces.
-If my device isn't suitable,
-explain the five-item batching
-example without installing
-anything.
-```
-
-</details>
-
-Start with **[RC12](docs/quickstart-rc12.md)** unless you want to repeat the original **[RC11](docs/quickstart.md)** demo.
+Use **RC12** for a new installation. Both public releases use source ZIPs. The private Virtual Preview already includes Linux and both releases.
 
 **Linux VM · Python 3.11+ · Git**
 
@@ -111,28 +92,35 @@ The [earlier Hybrid V1 study](https://github.com/timothyanderson096-ocdealcheck/
 
 ## Get help from an AI assistant
 
-Open the [RC12 guide](docs/quickstart-rc12.md) or [RC11 guide](docs/quickstart.md). At each step, expand **Ask AI**, copy the message and paste it into your assistant. It includes your version and the instructions for that step. If you’re unsure where to start, copy this message.
+For help with one step, open [RC12](docs/quickstart-rc12.md), [RC11](docs/quickstart.md) or [Virtual Preview](docs/virtual-preview.md). Expand **Ask AI** beside that step. Use the copy icon or select the text in the box. Paste it into your chat outside the demo.
+
+**If you’re unsure which guide to use**, copy this message.
 
 ```text
-I'm new to OC Labs GDN. Ask
-which version and step I'm on
-and what I see. Explain one
-thing at a time, keep all checks
-in place and wait for my reply.
-Don't run anything.
+Help me choose how to try OC Labs GDN.
+Ask what device I use and which file I have.
+Wait for my answer before giving instructions.
 
-Both versions require a
-disposable non-root Linux VM. If
-that is unavailable, show me how
-a reviewer catches an invalid
-batch size even when both tests
-pass. Do not ask for passwords
-or private code.
+If I only have a phone or no suitable PC,
+explain this example without installing anything.
+Five items should form two pairs and a single item.
+The original code loses item five. Both proposed
+fixes pass the tests. A scripted reviewer rejects
+the first because it also allows True as a batch
+size. The second keeps the positive-integer rule.
+
+For source ZIPs, RC12 is the suggested starting
+point. RC11 is the original release. Both need a
+disposable Linux VM with a non-root account.
+If I have GDN-Virtual-Preview.ova, use the separate
+Virtual Preview guide. Linux is already included.
+
+Give one step at a time and say what to expect.
+Wait for me. Keep all checks in place. Do not run
+commands, request uploads or ask for secrets.
 ```
 
-**On a phone?** [Follow the example](#a-bug-both-tests-missed) right here. Running the demo requires a disposable Linux virtual machine, a separate computer environment you can discard afterwards.
-
-You only need the public instructions for this conversation. Keep passwords, API keys and private files out of the chat. The scripted demo itself works without AI.
+**Already started?** Jump to [RC12 troubleshooting](docs/quickstart-rc12.md#if-a-step-stops), [RC11 troubleshooting](docs/quickstart.md#if-a-step-stops) or [Virtual Preview troubleshooting](docs/virtual-preview.md#stuck).
 
 ## Help test GDN
 
