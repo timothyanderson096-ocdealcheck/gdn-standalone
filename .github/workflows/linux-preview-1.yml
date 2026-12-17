@@ -1,0 +1,61 @@
+name: Publish Linux preview 1
+on:
+  push:
+    branches: [publish-linux-preview-1]
+    paths: [.github/workflows/linux-preview-1.yml]
+permissions:
+  contents: write
+concurrency: publish-linux-preview-1
+jobs:
+  publish:
+    if: github.repository == 'timothyanderson096-ocdealcheck/gdn-standalone'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      SOURCE_COMMIT: fcf8be9b7f4ce642a6ada48d6f6883c332e02458
+    steps:
+      - name: Get the public build scripts at the approved commit
+        run: |
+          set -euo pipefail
+          mkdir work
+          curl --fail --silent --show-error --location --retry 4 \
+            "https://codeload.github.com/$GITHUB_REPOSITORY/tar.gz/$SOURCE_COMMIT" -o source.tar.gz
+          tar -xzf source.tar.gz --strip-components=1 -C work
+          test -f work/virtual/build.sh
+      - name: Build from pinned packages, boot both releases and verify matching sources
+        run: |
+          set -euo pipefail
+          docker run --rm -v "$PWD/work:/work" -w /work/virtual debian:13-slim bash -euc '
+            export DEBIAN_FRONTEND=noninteractive
+            apt-get update -qq
+            apt-get install -y --no-install-recommends python3 curl ca-certificates binutils zstd qemu-system-x86 qemu-utils mtools syslinux libkmod2
+            bash build.sh
+            python3 smoke.py
+            python3 sources.py
+            python3 bundle.py
+            cd ..
+            sha256sum -c SHA256SUMS.txt
+          '
+      - name: Publish a separate preview with the source archives
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd work
+          sha256sum -c SHA256SUMS.txt
+          cat > notes.md <<'NOTES'
+          ## Start here
+
+          Download **GDN-Virtual-Preview.ova** and **SHA256SUMS.txt**. Check the file against the matching SHA-256 before import. On a 64-bit Intel or AMD PC, open the OVA with Oracle VirtualBox. Keep networking and shared folders off. Start the machine and press Enter for RC12. Select RC11 with an arrow key before pressing Enter to try the original release.
+
+          [Step-by-step instructions and AI help](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/blob/main/docs/virtual-preview.md)
+
+          Linux and both GDN releases are included. The scripted example runs offline. No model or API key is required. Both fixes pass the tests. The first review rejection is expected. Press Enter to inspect evidence. Save a screenshot before running again or shutting down. Press Q twice to power off.
+
+          **Preview status** · Tested with QEMU software emulation. Full import and startup in VirtualBox still need desktop confirmation. The demo only runs the included example.
+
+          **For developers** · GDN-Linux-Build.zip includes build scripts, GDN sources, notices and test records. GDN-Debian-Sources.tar contains the matching Debian source packages, including the kernel and bootloader. Neither is needed to run the demo.
+          NOTES
+          gh release create linux-preview-1 --repo "$GITHUB_REPOSITORY" --target "$SOURCE_COMMIT" \
+            --prerelease --latest=false --title "GDN Linux Virtual Preview 1 · RC12 and RC11" \
+            --notes-file notes.md GDN-Virtual-Preview.ova SHA256SUMS.txt GDN-Linux-Build.zip GDN-Debian-Sources.tar
