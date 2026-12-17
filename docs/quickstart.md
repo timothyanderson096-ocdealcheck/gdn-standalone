@@ -4,7 +4,7 @@
 
 # Install GDN RC11
 
-> **Check the file first.** This guide uses `GDN_0.4.5rc11_source.zip`. If you have `GDN-Virtual-Preview.ova`, [open the Virtual Preview guide](virtual-preview.md) and select **RC11** there. Linux is included in that file.
+> **Check the file first.** This guide uses `GDN_0.4.5rc11_source.zip`. To try just the example without preparing Linux, [download the Virtual Preview and follow its guide](virtual-preview.md) and select **RC11** there. Linux is included in that file.
 
 Use the original **Quickstart 1.1** helper. It verifies the RC11 ZIP, prepares a fresh workspace and prints both review decisions.
 

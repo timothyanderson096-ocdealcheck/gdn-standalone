@@ -4,11 +4,15 @@
 
 ## Choose your installation
 
-| Your setup | Steps | AI help |
+**Want to try GDN without setting up Linux?** [**Download the OVA**](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova) · [Start here](docs/virtual-preview.md) · [SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/SHA256SUMS.txt)
+
+The preview includes RC12 and RC11 on one virtual disk. You’ll need a 64-bit Intel or AMD PC and Oracle VirtualBox. The demo has been tested in QEMU. Full VirtualBox desktop testing is still pending.
+
+| What you want | Steps | AI help |
 | --- | --- | --- |
-| New to GDN | [RC12](docs/quickstart-rc12.md) | [Copy RC12 guide](docs/full-demo-rc12.md) |
-| Original release | [RC11](docs/quickstart.md) | [Copy RC11 guide](docs/full-demo-rc11.md) |
-| Private `.ova` file | [Preview](docs/virtual-preview.md) | [Copy preview guide](docs/full-demo-virtual.md) |
+| Offline demo | [Start](docs/virtual-preview.md) | [Copy demo guide](docs/full-demo-virtual.md) |
+| From source | [RC12](docs/quickstart-rc12.md) | [Copy RC12 guide](docs/full-demo-rc12.md) |
+| Original | [RC11](docs/quickstart.md) | [Copy RC11 guide](docs/full-demo-rc11.md) |
 
 **Want a hand?** Choose a link under **AI help**. Copy the whole text block and paste it into your chat for one step at a time. [Unsure where to start?](#get-help-from-an-ai-assistant)
 
@@ -16,7 +20,7 @@
 
 [![Install RC12 · New installs](assets/start-rc12.svg)](docs/quickstart-rc12.md) [![Install RC11 · Original release](assets/start-rc11.svg)](docs/quickstart.md)
 
-Use **RC12** for a new installation. Both public releases use source ZIPs. The private Virtual Preview already includes Linux and both releases.
+For your own projects, start with the **RC12 source ZIP**. Choose **RC11** to repeat the original process. The virtual preview above runs only the bundled example.
 
 **Linux VM · Python 3.11+ · Git**
 
@@ -112,8 +116,10 @@ size. The second keeps the positive-integer rule.
 For source ZIPs, RC12 is the suggested starting
 point. RC11 is the original release. Both need a
 disposable Linux VM with a non-root account.
-If I have GDN-Virtual-Preview.ova, use the separate
-Virtual Preview guide. Linux is already included.
+For a guided demo on a 64-bit Intel or AMD PC,
+use the Virtual Preview guide with Oracle VirtualBox.
+Linux and both releases are included in the OVA.
+For a source installation, use the matching ZIP guide.
 
 Give one step at a time and say what to expect.
 Wait for me. Keep all checks in place. Do not run

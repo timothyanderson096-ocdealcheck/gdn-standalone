@@ -1,32 +1,36 @@
 # GDN Virtual Preview · Full guide for AI
 
-**Already have `GDN-Virtual-Preview.ova`?** Copy the entire block using the copy icon or select the text manually. Paste it into your AI chat on your phone or computer. Your assistant will ask where you are up to. Keep the virtual machine offline.
+[**Download the OVA**](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova) · [SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/SHA256SUMS.txt)
+
+**Want a guided start?** Copy the entire block using the copy icon or select the text manually. Paste it into your AI chat on your phone or computer. Your assistant will ask where you are up to. Keep the virtual machine offline.
 
 [Follow the steps yourself](virtual-preview.md) · [I’m stuck](virtual-preview.md#stuck) · [I have a source ZIP instead](../README.md#choose-your-installation)
 
 ```text
 Help me run OC Labs GDN Virtual Preview on my
 computer. Ask what device and operating system I use,
-whether I have VirtualBox, and what I see now. Check
-that I already have GDN-Virtual-Preview.ova. If I have
-a source ZIP or no preview file, stop and help me
-choose the appropriate public GDN guide. Start where I
-am. Give me one action in plain English, say what I
+whether I have VirtualBox and what I see now. If I
+want to install from a source ZIP, direct me to the
+matching RC12 or RC11 source guide instead. Start
+where I am. Give me one action at a time, say what I
 should see, then wait for my reply.
 
 GDN-Virtual-Preview.ova contains Linux and one
 scripted example for RC12 and RC11. It needs no
 terminal, AI account or API key. Both releases passed
-this example in QEMU. VirtualBox disk conversion
-passed. A full VirtualBox import and boot still need
-desktop testing.
+this example in QEMU. A full VirtualBox import and
+boot still need desktop testing.
 
 1. Check your computer
 Use a 64-bit Intel or AMD PC with Oracle VirtualBox
 installed. If you’re on a phone, keep this guide open
-there and run the demo on your PC. Use only the
-preview file I received from OC Labs. If the checksum
-differs from the one below, stop.
+there and run the demo on your PC. If needed, use
+Oracle’s download page for VirtualBox.
+https://www.virtualbox.org/wiki/Downloads
+Help me download GDN-Virtual-Preview.ova from here.
+https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova
+Show me how to check SHA-256 locally. Stop on any
+mismatch with the expected value at the end.
 
 2. Import the file
 Double-click GDN-Virtual-Preview.ova. If it doesn’t
@@ -76,5 +80,5 @@ any changes before I make them. Never assume a step
 worked.
 
 Expected OVA SHA-256 for this preview
-f9486f59046f4700c37a4ceaec847df28397703907bbb96e7d7c0ff4a6c95a38
+93163ea5fed786cfd255a60188d65b7f97623e998d54de6f6518c4da5ba5789a
 ```

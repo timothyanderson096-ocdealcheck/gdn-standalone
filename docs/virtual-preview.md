@@ -4,9 +4,11 @@
 
 # Start GDN Virtual Preview
 
-**Already have `GDN-Virtual-Preview.ova` from OC Labs?** You have both releases and Linux in one file. Run a single scripted example offline, without a terminal, API key or AI account.
+[**Download GDN-Virtual-Preview.ova**](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova) · [Checksum file](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/SHA256SUMS.txt) · [Release notes](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/linux-preview-1)
 
-> **No preview file?** The public releases contain source ZIPs. [Start with RC12](quickstart-rc12.md), [repeat RC11](quickstart.md) or [see the example on your phone](../README.md#a-bug-both-tests-missed). The private preview is distributed separately.
+One file includes Linux, RC12 and RC11. Run the offline example without a terminal, AI account or API key. You can leave the developer archives on GitHub.
+
+> **Preview status** · Both releases passed the example in QEMU. Full import and startup in VirtualBox still need desktop confirmation.
 
 **Want one step at a time?** Expand **Ask AI** under any step. Copy the text in the box and paste it into a chat on your phone or computer. Keep the demo offline. You only need to share the instructions.
 
@@ -14,24 +16,25 @@
 
 Use a **64-bit Intel or AMD PC** with [Oracle VirtualBox](https://www.virtualbox.org/wiki/Downloads). You can keep this guide open on a phone. Run the demo on the PC.
 
-Before importing, compare the file’s SHA-256 checksum with [the value below](#file-details). If you need help, use the prompt here. Stop if the values differ.
+Download the OVA to your PC and leave it as one file. Before opening it, compare its SHA-256 checksum with [the value below](#file-details). The prompt here can walk you through that check. Stop if the values differ.
 
 <details>
 <summary><strong>Ask AI · Check my computer</strong></summary>
 
 ```text
-Help me check whether I can run
-GDN-Virtual-Preview.ova on a 64-bit Intel or AMD PC.
-Ask what device I have and show me how to check the
-processor and operating system. If I need VirtualBox,
-point me to Oracle’s official download. Stop if my
-device is unsuitable. Otherwise help me
-check the file’s SHA-256 locally. Stop on a mismatch.
-Expected SHA-256
-f9486f59046f4700c37a4ceaec847df28397703907bbb96e7d7c0ff4a6c95a38
-Give one plain-English step at a
-time and wait for my reply. Do not request passwords,
-private files or the OVA.
+Help me try GDN Virtual Preview. Ask which computer
+and operating system I use. Show me how to check for
+a 64-bit Intel or AMD processor. If my computer is
+unsuitable, stop. If needed, help me get VirtualBox.
+https://www.virtualbox.org/wiki/Downloads
+
+Help me download GDN-Virtual-Preview.ova from here.
+https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova
+Check the file's SHA-256 locally. Stop on a mismatch.
+93163ea5fed786cfd255a60188d65b7f97623e998d54de6f6518c4da5ba5789a
+
+Give one step at a time and wait for my reply.
+Do not request passwords, private files or the OVA.
 ```
 
 </details>
@@ -55,7 +58,7 @@ starting the machine. Give one plain-English step at a
 time and wait for my reply. Do not request passwords,
 private files or the OVA.
 Expected SHA-256
-f9486f59046f4700c37a4ceaec847df28397703907bbb96e7d7c0ff4a6c95a38
+93163ea5fed786cfd255a60188d65b7f97623e998d54de6f6518c4da5ba5789a
 ```
 
 </details>
@@ -67,6 +70,8 @@ Select **GDN Virtual Preview** and click **Start**. When you see five numbered i
 - **RC12** is selected by default. Press **Enter** to run.
 - **RC11** is the original release. Press an arrow key to select it, then **Enter**.
 - To inspect the example first, press **I**. Press **Esc** to go back.
+
+![GDN home screen showing RC12 selected and the Run demo button](../assets/linux-home.png)
 
 Allow a few minutes. [If nothing appears, get help here](#stuck).
 
@@ -94,6 +99,8 @@ The original code loses item five. Both fixes should restore it and pass both te
 | --- | --- | --- |
 | 1 | `REJECT` | Python treats `True` as 1. This fix lets it through as a batch size. |
 | 2 | `ACCEPT` | This fix requires a positive integer and rejects `True`. |
+
+![Both fixes passed two tests. The reviewer rejected the first and accepted the second.](../assets/linux-result12.png)
 
 **Seeing the first rejection is expected.** `CHECKS_PASSED` means the configured checks passed. Human review is still required.
 
@@ -162,9 +169,9 @@ not request passwords, private files or the OVA.
 Expected SHA-256 for the preview covered here
 
 ```text
-f9486f59046f4700c37a4ceaec847df28397703907bbb96e7d7c0ff4a6c95a38
+93163ea5fed786cfd255a60188d65b7f97623e998d54de6f6518c4da5ba5789a
 ```
 
-Both releases completed the example in QEMU. VirtualBox disk conversion passed. Import and startup in the VirtualBox desktop application still need testing.
+For developers, the [release assets](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/linux-preview-1) include the matching GDN build kit, licence notices and Debian source archive. [Inspect the build and test scripts](../virtual/README.md).
 
 [Back to installation options](../README.md#choose-your-installation)
