@@ -1,0 +1,144 @@
+name: Verify and publish RC12 Workbench 1
+on:
+  push:
+    branches: [publish-rc12-workbench-1]
+    paths: [.github/workflows/rc12-workbench-1.yml]
+permissions:
+  contents: read
+concurrency: publish-rc12-workbench-1
+env:
+  SOURCE_COMMIT: 3d79c7263761928782591b59cf3bc510156a814b
+  TAG: rc12-workbench-1
+jobs:
+  build:
+    permissions:
+      contents: write
+    if: github.repository == 'timothyanderson096-ocdealcheck/gdn-standalone'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    outputs:
+      digest: ${{ steps.draft.outputs.digest }}
+      draft_id: ${{ steps.draft.outputs.draft_id }}
+    steps:
+      - name: Build from public RC12 and checksum-pinned inputs
+        run: |
+          set -euo pipefail
+          mkdir work
+          curl -fsSL --retry 4 "https://codeload.github.com/$GITHUB_REPOSITORY/tar.gz/$SOURCE_COMMIT" -o source.tar.gz
+          tar -xzf source.tar.gz --strip-components=1 -C work
+          docker run --rm -v "$PWD/work:/work" -w /work/workbench debian:13-slim bash -euc '
+            export DEBIAN_FRONTEND=noninteractive
+            apt-get update -qq
+            apt-get install -y --no-install-recommends python3 curl ca-certificates binutils zstd
+            bash build.sh
+          '
+      - name: Exercise upload, review, checks, export and independent audit in offline Chromium
+        run: |
+          set -euo pipefail
+          python3 -m venv testenv
+          source testenv/bin/activate
+          python -m pip -q install playwright==1.56.0
+          python -m playwright install chromium --only-shell
+          cd work/workbench
+          python -u smoke.py custom | tee browser-test.log
+      - name: Assemble matching Debian sources, rebuild kit and ZIP fallback
+        run: |
+          set -euo pipefail
+          docker run --rm -v "$PWD/work:/work" -w /work/workbench debian:13-slim bash -euc '
+            apt-get update -qq
+            apt-get install -y --no-install-recommends python3 curl ca-certificates
+            python3 source_bundle.py
+            cd ..
+            sha256sum -c SHA256SUMS.txt
+          '
+      - name: Stage separate prerelease files for desktop verification
+        id: draft
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          cd work
+          sha256sum -c SHA256SUMS.txt
+          cat > notes.md <<'NOTES'
+          ## Start with GDN-RC12.html
+
+          Save **GDN-RC12.html** from Assets, check its SHA-256 and open the saved file in desktop Chrome. If you prefer an archive, extract **GDN-RC12.zip** to get the same HTML file. Choose **Run example** or **Use my project**. Keep the tab open and allow several minutes.
+
+          [Step-by-step guide, AI help and limits](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/blob/rc12-workbench-1/workbench/README.md)
+
+          The browser runs the public 0.4.5rc12 verification engine inside temporary Linux. No separate Linux installation, API key or model is required. The example has a preset fix and review.
+
+          **Own projects** · One trusted Python 3.13 module plus up to seven supporting files from the same directory. Use a function with JSON-compatible examples and no extra dependencies. Review the original, change and two checks before running. Only run code you trust. Results never grant publication approval.
+
+          **Optional chat help** · ChatGPT is selected first. Claude, Gemini, another text chat or manual entry also work through copy and paste. Nothing automatically connects to an AI service. Only share permitted material. Save the evidence ZIP privately.
+
+          **For developers** · GDN-RC12-Build.zip contains the build scripts, GDN sources, v86_64 inputs, test log and notices. GDN-Debian-Sources.tar includes the corresponding Debian sources. GitHub's automatic source archives are for rebuilding.
+          NOTES
+          gh release create "$TAG" --repo "$GITHUB_REPOSITORY" --target "$SOURCE_COMMIT" \
+            --title "GDN RC12 Workbench 1 · One-file desktop preview" --draft --prerelease --latest=false \
+            --notes-file notes.md GDN-RC12.html GDN-RC12.zip SHA256SUMS.txt GDN-RC12-Build.zip GDN-Debian-Sources.tar
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases?per_page=50" --jq '.[] | select(.tag_name=="rc12-workbench-1" and .draft) | .id')
+          [[ "$id" =~ ^[0-9]+$ ]]
+          echo "draft_id=$id" >> "$GITHUB_OUTPUT"
+          echo "digest=$(sha256sum GDN-RC12.html | cut -d' ' -f1)" >> "$GITHUB_OUTPUT"
+  verify:
+    permissions:
+      contents: write
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-2025, macos-15, ubuntu-24.04]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 22
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Retrieve and hash the exact staged HTML file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ needs.build.outputs.draft_id }}
+          EXPECTED: ${{ needs.build.outputs.digest }}
+        run: |
+          set -euo pipefail
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID/assets" --jq '.[] | select(.name=="GDN-RC12.html") | .id' | tr -d '\r')
+          [[ "$id" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/releases/assets/$id" -H 'Accept: application/octet-stream' > GDN-RC12.html
+          mkdir workbench
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$SOURCE_COMMIT/workbench/smoke.py" -o workbench/smoke.py
+          if [[ "$RUNNER_OS" = Windows ]]; then py=python; else py=python3; fi
+          "$py" -c 'import hashlib,os,pathlib; h=hashlib.sha256(pathlib.Path("GDN-RC12.html").read_bytes()).hexdigest(); print(h); assert h==os.environ["EXPECTED"]'
+      - name: Test the complete local file with browser networking off
+        run: |
+          set -euo pipefail
+          if [[ "$RUNNER_OS" = Windows ]]; then
+            python -m venv testenv
+            source testenv/Scripts/activate
+          else
+            python3 -m venv testenv
+            source testenv/bin/activate
+          fi
+          python -m pip -q install playwright==1.56.0
+          python -m playwright install chromium --only-shell
+          cd workbench
+          python -u smoke.py custom
+  publish:
+    needs: [build, verify]
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Publish the verified prerelease without replacing the default release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: ${{ needs.build.outputs.draft_id }}
+          EXPECTED: ${{ needs.build.outputs.digest }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID"
+          gh api "$api" | jq -e --arg sha "$SOURCE_COMMIT" --arg digest "sha256:$EXPECTED" '
+            .draft and .prerelease and .tag_name=="rc12-workbench-1" and .target_commitish==$sha and
+            (.assets|length)==5 and any(.assets[]; .name=="GDN-RC12.html" and .digest==$digest)'
+          gh api -X PATCH "$api" -F draft=false -F prerelease=true -f make_latest=false --jq '.html_url'
