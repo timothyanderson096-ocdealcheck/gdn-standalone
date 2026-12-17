@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="224" height="64" viewBox="0 0 224 64" role="img" aria-labelledby="title">
+<title id="title">Install RC12 · Recommended</title>
+<rect width="224" height="64" rx="11" fill="#64edc6"/>
+<g fill="#082737" font-family="Arial, Helvetica, sans-serif">
+<text x="17" y="27" font-weight="700" font-size="20">Install RC12</text>
+<text x="18" y="48" font-size="15">Recommended</text>
+<circle cx="190" cy="32" r="18"/>
+</g>
+<path d="M182 32h16m-7-7 7 7-7 7" fill="none" stroke="#64edc6" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
