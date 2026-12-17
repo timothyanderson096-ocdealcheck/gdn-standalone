@@ -1,0 +1,5 @@
+{
+ "pool/main/s/seabios/seabios_1.16.3-2.dsc": ["1a95960c0f7e5c5a4c04bed1b5c3359b7518099b15a4ab8e8d37f50b8c3f6b36", 1589],
+ "pool/main/s/seabios/seabios_1.16.3.orig.tar.gz": ["374dd8f6938e1673b084de4b2964514f7f9fd1b60eca1c12066c484d26286272", 637076],
+ "pool/main/s/seabios/seabios_1.16.3-2.debian.tar.xz": ["237583c39828f9f5f7bb6f40ba2321f632911ea9891ddc79f54d5e4f0c7b726d", 8908]
+}

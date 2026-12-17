@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; worker-src blob:; style-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>GDN RC12 · OC Labs</title>
+<style>@@STYLE@@</style>
+</head>
+<body>
+<header><div class="bar"><div class="brand"><span class="mark" aria-hidden="true">◈</span> OC LABS <span class="barline">/</span> GDN <b>RC12</b></div>
+<button id="guide" class="gold">Copy whole guide for AI</button></div></header>
+<main>
+<noscript>This application needs JavaScript and WebAssembly. Open the downloaded HTML file in desktop Chrome.</noscript>
+<section id="home">
+<div class="hero">
+<div class="eyebrow">Working preview &nbsp; / &nbsp; 01</div>
+<h1>Check a Python fix.</h1>
+<p class="lead">Try a working example or bring a small Python project. GDN checks the original, tests a proposed fix and records your review.</p>
+<div class="actions"><button id="sample" class="primary">Run example <span>→</span></button><button id="custom">Use my project</button></div>
+<p class="small">Linux and Python are built in. Allow a few minutes on a desktop computer. Keep this tab open.</p>
+</div>
+<div class="layout">
+<article><div class="eyebrow">Inside the example</div><h2>Three minutes, in seconds</h2>
+<div class="trace"><span>Original</span><strong>30</strong><span class="arrow">→</span><span>Proposed</span><strong>180</strong></div>
+<p>Check the conversion and make sure zero stays zero. This example uses a preset repair and review. You can edit both before running.</p>
+<button id="editSample" class="link">Explore the example →</button></article>
+<article><div class="eyebrow">With your own code</div><h2>Choose an assistant</h2>
+<p>Copy a prompt into ChatGPT, Claude, Gemini or another chat. Paste the reply back here. You can also write the change yourself.</p>
+<p class="small">Runs locally. No API key, account connection or automatic upload. Only share code you have permission to share.</p>
+</article></div>
+</section>
+<section id="project" hidden>
+<div class="sectiontop"><button id="homeBtn" class="link">← Start</button><span class="eyebrow">Your project</span><button id="clear" class="link">Clear project</button></div>
+<nav aria-label="Project steps">
+<button data-step="0">1 &nbsp; Project</button><button data-step="1">2 &nbsp; Fix &amp; tests</button><button data-step="2">3 &nbsp; Review</button>
+</nav>
+<div class="pane">
+<div class="choice"><label>Assistant <select id="assistant"><option>ChatGPT</option><option>Claude</option><option>Gemini</option><option>Other</option><option>No assistant</option></select></label>
+<a target="_blank" rel="noopener noreferrer" id="openChat" href="https://chatgpt.com/">Open ChatGPT ↗</a><button id="help" class="link">Copy help for this step</button></div>
+<section class="step" id="original">
+<h2>What needs fixing?</h2>
+<p>Choose one Python file to change. Use a function that returns a value from simple inputs. You can include up to seven supporting modules from the same folder.</p>
+<label class="file">Choose your main .py file<input id="file" type="file" accept=".py,text/x-python"></label>
+<details><summary>Include supporting files <span id="count"></span></summary>
+<p>Top-level .py files only. They stay unchanged and appear in both prompts. Select the full set in one go.</p>
+<input aria-label="Supporting files" type="file" id="extra" multiple accept=".py"><p id="names"></p><button class="link" id="removeExtra">Remove supporting files</button></details>
+<label>Filename<input id="name" value="main.py" maxlength="83" spellcheck="false"></label>
+<label>Original code<textarea id="before" rows="7" class="code" spellcheck="false" placeholder="Or paste the original Python code here"></textarea></label>
+<label>Describe the change<textarea id="task" rows="2" maxlength="1500" placeholder="For example, convert minutes to seconds and keep zero unchanged."></textarea></label>
+<p class="small">Up to 400 lines and 32 KiB per file. Use trusted, self-contained Python 3.13 code. No package downloads or network. Check for secrets before sharing.</p>
+<div class="actions"><button id="fixPrompt" class="primary">Copy fix prompt</button><button id="write">Enter fix myself →</button></div>
+</section>
+<section class="step" id="proposal" hidden>
+<h2>Check the fix and both examples</h2>
+<div id="importBox"><p>Paste the prompt into <span class="provider">ChatGPT</span>. Copy the whole reply back here. Check the proposed values against what your code should do.</p>
+<label>Assistant’s reply<textarea id="reply" rows="3" placeholder="Paste the answer including the first line and all the code" class="code" spellcheck="false"></textarea></label>
+<div class="actions"><button id="parse">Fill from reply</button><button id="recopy" class="link">Copy fix prompt again</button></div></div>
+<label>Complete replacement file<textarea id="after" rows="7" class="code" spellcheck="false" placeholder="You can also enter the complete revised Python file here"></textarea></label>
+<label>Function name<input id="fn" placeholder="seconds" spellcheck="false"></label>
+<p>Use a list of inputs and one expected return value in JSON. For <code>seconds(3)</code>, use <code>[3]</code> and <code>180</code>. Put quotes around text.</p>
+<fieldset><legend>Fix this case</legend><p>The original must return the wrong value here.</p><div class="pair"><label>Inputs<input id="fixArgs" placeholder="[3]"></label><label>Expected result<input id="fixExpected" placeholder="180"></label></div></fieldset>
+<fieldset><legend>Keep this working</legend><p>Both versions must return the right value here.</p><div class="pair"><label>Inputs<input id="keepArgs" placeholder="[0]"></label><label>Expected result<input id="keepExpected" placeholder="0"></label></div></fieldset>
+<div class="actions"><button class="primary" id="compare">Review the change →</button><button data-step="0">Back</button></div>
+</section>
+<section class="step" id="review" hidden>
+<h2>Review before you run</h2>
+<p id="goal"></p>
+<div class="pair"><div>Original<pre id="left"></pre></div><div>Proposed<pre id="right"></pre></div></div>
+<p id="examples"></p><details id="support" hidden><summary>Review supporting code</summary><pre id="sources"></pre></details>
+<div id="second"><p>For a second opinion, paste this prompt into a fresh chat. Read the reply and record your own decision below. GDN cannot verify the identity or independence of a reviewer.</p>
+<button id="reviewPrompt">Copy review prompt</button></div>
+<label>Review decision<select id="decision"><option value="">Choose a decision</option><option value="ACCEPT">Accept for testing</option><option value="REJECT">Reject this fix</option><option value="NEEDS_REVIEW">More review needed</option></select></label>
+<label>Reason for the decision<textarea id="summary" rows="3" maxlength="1800" placeholder="What changed, and what else might break?"></textarea></label>
+<label class="trust"><input type="checkbox" id="trust">I have reviewed and trust the code and both examples. Run these copies in the temporary Linux environment. Even a rejected fix will be executed for testing.</label>
+<p class="small">Only run trusted code. This preview is unsuitable for hostile inputs. Nothing is published or written back to your project.</p>
+<div class="actions"><button class="primary" id="run">Run RC12 →</button><button data-step="1">Back</button></div>
+</section>
+<p id="invalid" role="alert" hidden></p>
+</div>
+</section>
+<section id="running" class="pane" hidden>
+<div class="eyebrow" id="runLabel">Local verification</div><h2 id="phase" aria-live="polite">Preparing your workspace</h2>
+<progress id="progress" max="7" value="0" aria-label="Verification progress"></progress>
+<div class="sectiontop"><span id="elapsed">0:00</span><span class="small">Offline · temporary Linux guest</span></div>
+<p>Leave this tab in front. Starting Linux can take a minute. A slow computer may need several minutes for the complete run.</p>
+<button id="cancel">Stop and return</button>
+</section>
+<section id="result" class="pane" hidden>
+<div id="resultLabel" class="eyebrow"></div><h2 id="verdict" tabindex="-1"></h2><p id="interpretation"></p>
+<div id="checks"></div>
+<p id="next"></p>
+<div class="actions"><button id="evidence" class="primary">Save evidence ZIP</button><button id="candidate">Save proposed .py</button></div>
+<p id="sensitive" class="small">Evidence includes code, examples, logs and review notes. Keep the ZIP private. Save it before leaving this screen.</p>
+<details><summary>Technical result and SHA-256</summary><pre id="raw"></pre></details>
+<div class="actions"><button id="edit">Review inputs</button><button id="again">Start over</button><button id="copyStatus" class="link">Copy troubleshooting prompt</button></div>
+</section>
+<details class="faq"><summary>Requirements and troubleshooting</summary>
+<p>Save GDN-RC12.html, then open it from Downloads in desktop Chrome. A university browser policy may block local scripts, WebAssembly or workers. If you see code, open the saved file in a browser instead of an editor or file preview. Keep at least 1 GB of memory available.</p>
+<p>Use simple module names like units.py. Pick a top-level function with positional inputs and a JSON-compatible return value. Compare exact JSON values. An exception, a missing library or an already fixed original will stop a successful result. Project edits clear earlier review decisions.</p>
+<p>If copy is blocked, select the prompt in the copy window. The guide works in any text chat. No app or subscription is bundled. Use the Linux source release for custom environments and automated workers.</p>
+</details>
+<footer>OC Labs · GDN 0.4.5rc12 &nbsp; / &nbsp; Browser preview 1
+<details><summary>Source and licences</summary><p>© 2026 Timothy Anderson. GDN and Workbench are Apache 2.0. Other components keep their own licences. Includes Debian Linux, SeaBIOS and v86_64.</p>
+<a href="https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/rc12-workbench-1" target="_blank" rel="noopener noreferrer">Matching source archives ↗</a>
+<button id="licences" class="link">Save licence notices</button><pre>@@NOTICE@@</pre></details></footer>
+</main>
+<dialog id="manual"><h2>Copy this prompt</h2><textarea id="copyText" rows="11" readonly aria-label="Prompt to copy"></textarea><div class="actions"><button id="copied" class="primary">Done</button></div></dialog>
+<div id="toast" role="status" hidden></div>
+@@ASSETS@@
+<script>@@SCRIPT@@</script>
+</body></html>

@@ -1,0 +1,15 @@
+#!/bin/sh
+export PATH=/usr/bin:/bin
+bb=/bin/busybox
+$bb mount -t devtmpfs devtmpfs /dev
+$bb mount -t proc proc /proc
+$bb mount -t sysfs sysfs /sys
+$bb mount -t tmpfs -o size=64m,mode=1777,nosuid,nodev tmpfs /tmp
+$bb mount -t tmpfs -o size=256m,mode=0700,uid=1000,gid=1000,nosuid,nodev tmpfs /work
+$bb ip link set lo up
+$bb hostname gdn
+export MALLOC_ARENA_MAX=2 HOME=/work LC_ALL=C.UTF-8 PYTHONDONTWRITEBYTECODE=1
+exec </dev/ttyS0 >/dev/ttyS0 2>&1
+echo READY
+$bb stty raw -echo
+exec /usr/bin/python3 -Bu /boot.py
