@@ -1,0 +1,47 @@
+name: Verify the same RC12 download on current macOS
+on:
+  push:
+    branches: [publish-rc12-workbench-1]
+    paths: [.github/workflows/rc12-current-mac.yml]
+permissions:
+  contents: write
+env:
+  SOURCE_COMMIT: 3d79c7263761928782591b59cf3bc510156a814b
+jobs:
+  current-mac:
+    if: github.repository == 'timothyanderson096-ocdealcheck/gdn-standalone'
+    runs-on: macos-26
+    timeout-minutes: 22
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Retrieve and hash the exact staged HTML file
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_ID: '486350142'
+          EXPECTED: '3e451843718059f38b93676dc12fa2ee4625d16f16c31f474cc9060c065ab7a0'
+        run: |
+          set -euo pipefail
+          id=$(gh api "repos/$GITHUB_REPOSITORY/releases/$RELEASE_ID/assets" --jq '.[] | select(.name=="GDN-RC12.html") | .id' | tr -d '\r')
+          [[ "$id" =~ ^[0-9]+$ ]]
+          gh api "repos/$GITHUB_REPOSITORY/releases/assets/$id" -H 'Accept: application/octet-stream' > GDN-RC12.html
+          mkdir workbench
+          curl -fsSL --retry 4 "https://raw.githubusercontent.com/$GITHUB_REPOSITORY/$SOURCE_COMMIT/workbench/smoke.py" -o workbench/smoke.py
+          if [[ "$RUNNER_OS" = Windows ]]; then py=python; else py=python3; fi
+          "$py" -c 'import hashlib,os,pathlib; h=hashlib.sha256(pathlib.Path("GDN-RC12.html").read_bytes()).hexdigest(); print(h); assert h==os.environ["EXPECTED"]'
+      - name: Test the complete local file with browser networking off
+        run: |
+          set -euo pipefail
+          if [[ "$RUNNER_OS" = Windows ]]; then
+            python -m venv testenv
+            source testenv/Scripts/activate
+          else
+            python3 -m venv testenv
+            source testenv/bin/activate
+          fi
+          python -m pip -q install playwright==1.56.0
+          python -m playwright install chromium --only-shell
+          cd workbench
+          python -u smoke.py custom
+
