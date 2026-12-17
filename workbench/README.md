@@ -27,6 +27,40 @@ the issue to campus IT. Do not tell me to disable security controls.
 
 </details>
 
+<details>
+<summary>How to check your download on Windows, Mac or Linux</summary>
+
+A SHA-256 is a fingerprint of a file. Check it before opening the application. Use the row for the file you saved. If your browser added a number such as (1), use the actual name in the command. If you chose the ZIP, check that file before extracting it.
+
+| File | SHA-256 for Workbench 1 |
+| --- | --- |
+| `GDN-RC12.html` | `3e451843718059f38b93676dc12fa2ee4625d16f16c31f474cc9060c065ab7a0` |
+| `GDN-RC12.zip` | `337afcab97730fc9dffe529e965d49df77568b245951d222f5b09f301c65a36c` |
+
+Open a terminal in the folder where you saved the file. Copy the single command for your system. Substitute `GDN-RC12.zip` for `GDN-RC12.html` if you downloaded the ZIP.
+
+**Windows PowerShell**
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\GDN-RC12.html
+```
+
+**macOS Terminal**
+
+```sh
+shasum -a 256 GDN-RC12.html
+```
+
+**Linux Terminal**
+
+```sh
+sha256sum GDN-RC12.html
+```
+
+Compare all 64 letters and numbers. Uppercase and lowercase are equivalent. If anything differs, stop and download a fresh copy from the release. The command only reads the file.
+
+</details>
+
 ## Check a change in your own project
 
 Choose **Use my project**. Pick ChatGPT, Claude, Gemini, Other or No assistant. ChatGPT is the initial choice. The links open a new tab. You choose what to paste. The workbench has no provider account connection and makes zero model calls. Account terms and usage limits depend on the chat you open.
@@ -44,6 +78,21 @@ Choose **Use my project**. Pick ChatGPT, Claude, Gemini, Other or No assistant. 
 - Verification uses a fresh 512 MiB Debian guest, a non-root account, no network adapter or shared folders, process and file limits, and a ten-minute browser timer. The guest runs only in memory. Refresh, stop or close discards it. Use only reviewed, trusted code. The emulator and GDN are unsuitable for hostile input. Code can mislead tests. Read [security guidance](../SECURITY.md).
 - A slow browser, background tab or low memory can interrupt a run. Keep the tab active, try the example in desktop Chrome and check **Technical result**. A blocked original usually means the examples, environment or function name need attention. A reviewer rejection stands even when both examples pass. Resolve it before another run.
 - **Copy troubleshooting prompt** includes stage outcomes without source or log contents. Never share the evidence ZIP casually. It includes source, review notes, inputs and logs. Retain the displayed bundle SHA-256 separately. You can check the extracted `evidence` folder with RC12 `gdn audit --bundle evidence --expected-digest DIGEST` in a fresh trusted Linux environment. The audit checks evidence consistency. It cannot certify general correctness or provider identity.
+
+## Desktop test record
+
+On 17 December 2026, automated tests used the same downloaded HTML file and headless Chromium 141 on GitHub-hosted runners. Each test selected a two-file Python project, pasted a prepared response, confirmed the examples, recorded a decision and downloaded both the evidence and the proposed file. Browser networking was offline. The test observed no HTTP requests or page errors.
+
+| Environment | Project check | Evidence ZIP | Job log |
+| --- | --- | --- | --- |
+| Windows Server 2025 · x64 | Passed | Saved | [Windows](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/actions/runs/50054568205/job/154310869978) |
+| macOS 15 · Apple silicon | Passed | Saved | [Mac 15](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/actions/runs/50054568205/job/154310869890) |
+| macOS 26 · Apple silicon | Passed | Saved | [Mac 26](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/actions/runs/50055581137/job/154312833112) |
+| Ubuntu 24.04 · x64 | Passed | Saved | [Linux](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/actions/runs/50054568205/job/154310870151) |
+
+The [build check](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/actions/runs/50054568205/job/154309336150) also extracted the ZIP and audited its contents with RC12 outside the browser. The build kit includes that test record. These results cover the tested file on the named runners. Speed and local browser policies vary.
+
+**Use a Chromium desktop browser first.** A separate Firefox trial did not complete within 400 seconds. Safari and mobile execution have not been verified. The tests used prepared text to exercise the manual handoff. They did not use live ChatGPT, Claude or Gemini accounts.
 
 ## Implementation and rebuild
 

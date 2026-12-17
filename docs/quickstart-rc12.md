@@ -1,3 +1,7 @@
+**Want to use RC12 on a small Python project without installing Linux?** [Download GDN-RC12.html](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/GDN-RC12.html) · [Verify SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/SHA256SUMS.txt) · [Open the browser guide](../workbench/README.md) · [Copy the guide for AI](workbench-help.md)
+
+Open the saved file in desktop Chrome. Choose **Run example** or **Use my project**. The guide below covers the separate Linux source edition.
+
 [![GDN RC12 · Copy the full demo for AI](../assets/guide-rc12.svg)](full-demo-rc12.md)
 
 [**Full demo for AI**](full-demo-rc12.md) · [GDN home](../README.md) / [RC12 release](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/tag/v0.4.5rc12) · [Switch to RC11](quickstart.md)

@@ -1,16 +1,29 @@
-[![OC Labs GDN · Copy the full RC12 demo for AI](assets/gdn-full-demo.svg)](docs/full-demo-rc12.md)
+## [Download GDN RC12 for desktop](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/GDN-RC12.html)
 
-**First time here?** GDN tests code changes, records the review and leaves the final decision to you. [See the five-item example](#a-bug-both-tests-missed) on any device, without installing anything.
+**One HTML file · Linux and Python included · No API key required**
+
+[Download as ZIP](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/GDN-RC12.zip) · [Verify SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/SHA256SUMS.txt) · [Step-by-step help](workbench/README.md) · [Copy the whole guide for AI](docs/workbench-help.md)
+
+1. Save **GDN-RC12.html** and match its SHA-256 to the checksum file. If you chose the ZIP, extract it first.
+2. Open the saved HTML in desktop Chrome. Choose **Run example** or **Use my project**.
+3. Leave the tab open for a few minutes. Save your evidence ZIP before closing.
+
+**Bring your own Python project.** Test a change to one trusted module with up to seven supporting files. You choose the examples, review the change and decide what to keep. Use ChatGPT, Claude, Gemini, another text chat or your own code. ChatGPT is the first option. Copy and paste only what you can share. The app makes no automatic AI calls.
+
+**Browser preview** · [Desktop Chromium tested on Windows, macOS and Linux](workbench/README.md#desktop-test-record). Use the source edition for custom dependencies, larger jobs or automated workers. [See what the checks cover](workbench/README.md#limits-and-recovery).
+
+**On a phone?** [See the five-item example](#a-bug-both-tests-missed) without installing anything.
 
 ## Choose your installation
 
-**Want to try GDN without setting up Linux?** [**Download the OVA**](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova) · [Start here](docs/virtual-preview.md) · [SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/SHA256SUMS.txt)
+**Prefer the RC11 and RC12 VirtualBox demo?** [**Download the OVA**](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/GDN-Virtual-Preview.ova) · [Start here](docs/virtual-preview.md) · [SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/linux-preview-1/SHA256SUMS.txt)
 
 The preview includes RC12 and RC11 on one virtual disk. You’ll need a 64-bit Intel or AMD PC and Oracle VirtualBox. The demo has been tested in QEMU. Full VirtualBox desktop testing is still pending.
 
 | What you want | Steps | AI help |
 | --- | --- | --- |
-| Offline demo | [Start](docs/virtual-preview.md) | [Copy demo guide](docs/full-demo-virtual.md) |
+| Small Python repairs | [Workbench](workbench/README.md) | [Copy guide](docs/workbench-help.md) |
+| VirtualBox demo | [Start](docs/virtual-preview.md) | [Copy demo guide](docs/full-demo-virtual.md) |
 | From source | [RC12](docs/quickstart-rc12.md) | [Copy RC12 guide](docs/full-demo-rc12.md) |
 | Original | [RC11](docs/quickstart.md) | [Copy RC11 guide](docs/full-demo-rc11.md) |
 
@@ -18,9 +31,11 @@ The preview includes RC12 and RC11 on one virtual disk. You’ll need a 64-bit I
 
 ## Try it locally
 
+[![OC Labs GDN · Copy the full RC12 demo for AI](assets/gdn-full-demo.svg)](docs/full-demo-rc12.md)
+
 [![Install RC12 · New installs](assets/start-rc12.svg)](docs/quickstart-rc12.md) [![Install RC11 · Original release](assets/start-rc11.svg)](docs/quickstart.md)
 
-For your own projects, start with the **RC12 source ZIP**. Choose **RC11** to repeat the original process. The virtual preview above runs only the bundled example.
+For the full command-line workflow, start with the **RC12 source ZIP**. Choose **RC11** to repeat the original process. The virtual preview above runs only the bundled example.
 
 **Linux VM · Python 3.11+ · Git**
 
@@ -96,7 +111,7 @@ The [earlier Hybrid V1 study](https://github.com/timothyanderson096-ocdealcheck/
 
 ## Get help from an AI assistant
 
-For help with one step, open [RC12](docs/quickstart-rc12.md), [RC11](docs/quickstart.md) or [Virtual Preview](docs/virtual-preview.md). Expand **Ask AI** beside that step. Use the copy icon or select the text in the box. Paste it into your chat outside the demo.
+In Workbench, select **Copy help for this step**. For other ways to install, open [RC12](docs/quickstart-rc12.md), [RC11](docs/quickstart.md) or [Virtual Preview](docs/virtual-preview.md). Expand **Ask AI** beside that step. Use the copy icon or select the text in the box. Paste it into your chat outside the demo.
 
 **If you’re unsure which guide to use**, copy this message.
 
@@ -112,6 +127,11 @@ The original code loses item five. Both proposed
 fixes pass the tests. A scripted reviewer rejects
 the first because it also allows True as a batch
 size. The second keeps the positive-integer rule.
+
+For a small Python change, offer RC12 Workbench
+in desktop Chrome. Help me verify the named HTML
+release asset and run the example. Linux is built in.
+I can use manual chat prompts or my own code.
 
 For source ZIPs, RC12 is the suggested starting
 point. RC11 is the original release. Both need a
@@ -130,6 +150,6 @@ commands, request uploads or ask for secrets.
 
 ## Help test GDN
 
-[Share a result or report a failed run](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/issues/1). Include your operating system, Python version, command and observed result. Remove private data first. For security concerns, follow the [private reporting guidance](SECURITY.md).
+[Share a result or report a failed run](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/issues/1). For Workbench, include your operating system, browser version and result. Keep code and evidence ZIPs private. For the command line, include your Python version, command and observed result. Remove private data first. For security concerns, follow the [private reporting guidance](SECURITY.md).
 
 Copyright 2026 Timothy Anderson · OC Labs · [Apache 2.0](LICENSE) · [Notice](NOTICE)

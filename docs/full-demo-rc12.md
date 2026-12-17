@@ -1,5 +1,9 @@
 # GDN RC12 · Full demo for AI
 
+**Want to use RC12 on a small Python project without installing Linux?** [Download GDN-RC12.html](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/GDN-RC12.html) · [Verify SHA-256](https://github.com/timothyanderson096-ocdealcheck/gdn-standalone/releases/download/rc12-workbench-1/SHA256SUMS.txt) · [Open the browser guide](../workbench/README.md) · [Copy the guide for AI](workbench-help.md)
+
+Open the saved file in desktop Chrome. Choose **Run example** or **Use my project**. The guide below covers the separate Linux source edition.
+
 **Using the Linux preview (.ova)?** [Copy the Virtual Preview prompt instead](full-demo-virtual.md). Select RC12 on its home screen.
 
 **Copy the whole block below** and paste it into your AI assistant once. It covers the download, setup, example, expected results, evidence check, optional installation and troubleshooting.
