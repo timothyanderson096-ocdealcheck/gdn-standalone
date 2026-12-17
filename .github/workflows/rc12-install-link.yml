@@ -1,0 +1,61 @@
+name: Verify public downloads and link the original RC12 instructions
+on:
+  push:
+    branches: [publish-rc12-workbench-1]
+    paths: [.github/workflows/rc12-install-link.yml]
+permissions:
+  contents: write
+concurrency: rc12-install-link
+jobs:
+  install-link:
+    if: github.repository == 'timothyanderson096-ocdealcheck/gdn-standalone'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Compare both public downloads with the desktop-tested build
+        run: |
+          set -euo pipefail
+          for name in GDN-RC12.html GDN-RC12.zip SHA256SUMS.txt; do
+            curl -fsSL --retry 4 --retry-all-errors --max-time 120 "https://github.com/$GITHUB_REPOSITORY/releases/download/rc12-workbench-1/$name" -o "$name"
+          done
+          sha256sum GDN-RC12.html GDN-RC12.zip
+          echo '3e451843718059f38b93676dc12fa2ee4625d16f16c31f474cc9060c065ab7a0  GDN-RC12.html' | sha256sum -c -
+          grep -E '^[a-f0-9]{64}  GDN-RC12\.(html|zip)$' SHA256SUMS.txt > desktop.txt
+          test "$(wc -l < desktop.txt)" = 2
+          sha256sum -c desktop.txt
+          unzip -p GDN-RC12.zip GDN-RC12.html | cmp GDN-RC12.html -
+      - name: Link the desktop edition above the original source guide
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          api="repos/$GITHUB_REPOSITORY/releases/481613397"
+          gh api "$api" > old.json
+          python3 - <<'PY'
+          import hashlib, json
+          from pathlib import Path
+          data = json.loads(Path('old.json').read_text())
+          assert data['tag_name']=='v0.4.5rc12' and data['id']==481613397 and not data['draft']
+          old = data['body']
+          assert hashlib.sha256((old.replace('\r\n','\n').strip()+'\n').encode()).hexdigest()=='c2a3c6e920c6dff572ca5a17349bd7a8e586db57698f2f43c6c60ea126396f0d'
+          first, rest = old.split('\n',1)
+          assert first.strip()=='## Start here · GDN RC12'
+          base='https://github.com/timothyanderson096-ocdealcheck/gdn-standalone'
+          url=base+'/releases/download/rc12-workbench-1/'
+          note=(f'**[Download RC12 Workbench for desktop]({url}GDN-RC12.html)** · [ZIP option]({url}GDN-RC12.zip) · '
+                f'[Verify SHA-256]({url}SHA256SUMS.txt) · [Browser guide]({base}/blob/main/workbench/README.md)\n\n'
+                'Open the saved HTML file in desktop Chrome. Choose **Run example** or **Use my project** for small, trusted Python projects. '
+                'Linux is included. ChatGPT is the first choice for optional copy-and-paste help. Claude, Gemini and other text assistants can use the same prompts.\n\n'
+                '### Original source edition')
+          Path('changes.json').write_text(json.dumps({'body':first+'\n\n'+note+'\n'+rest}))
+          PY
+          gh api -X PATCH "$api" --input changes.json > updated.json
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          a, b, changes = [json.loads(Path(x+'.json').read_text()) for x in ('old','updated','changes')]
+          assert b['body'].replace('\r\n','\n')==changes['body'].replace('\r\n','\n')
+          assert all(a[k]==b[k] for k in ('id','tag_name','target_commitish','name','prerelease','draft'))
+          assert {(x['id'],x['digest']) for x in a['assets']}=={(x['id'],x['digest']) for x in b['assets']}
+          print('Linked the new download and preserved every original asset', b['html_url'])
+          PY
