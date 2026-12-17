@@ -1,0 +1,1 @@
+qemu-system-x86 qemu-utils qemu-system-common qemu-system-data seabios syslinux syslinux-common isolinux genisoimage mtools cpio dosfstools libaio1t64 libbpf1 libcapstone5 libfdt1 libfuse3-4 libibverbs1 libpmem1 librdmacm1t64 libslirp0 liburing2 libvdeplug2t64 libndctl6 libdaxctl1 libnl-route-3-200 libnl-3-200 libpmemobj1

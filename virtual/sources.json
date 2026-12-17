@@ -1,0 +1,710 @@
+{
+ "pool/main/b/base-files/base-files_13.8+deb13u8.dsc": [
+  "034d399f488ceb536a407fd1138eb6b564ec709be4c19f636ff9166bb7295472",
+  1247
+ ],
+ "pool/main/b/base-files/base-files_13.8+deb13u8.tar.xz": [
+  "a86beb649384499dfa575d52dca5cc8418a51b60b4ea081dd00a68c1abd792c2",
+  83524
+ ],
+ "pool/main/b/brotli/brotli_1.1.0-2+deb13u1.debian.tar.xz": [
+  "848994612c6eb5e413d7df0e307ec7661855f5383c8cd10507e890fb7ee809ff",
+  7764
+ ],
+ "pool/main/b/brotli/brotli_1.1.0-2+deb13u1.dsc": [
+  "64a1cd7422150e5c639d9892d6ffa837438b341f521e68ac4e75f6ef4eca49a2",
+  2469
+ ],
+ "pool/main/b/brotli/brotli_1.1.0.orig.tar.gz": [
+  "10973f4b4199eafa1d5735ef661ddb2ec2f97319ee9fd1824d4aabe08cff5265",
+  512036
+ ],
+ "pool/main/b/busybox/busybox_1.37.0-6.debian.tar.xz": [
+  "10b2cd64b41c26ae134e1cd6135b68575bbe79356c20985f35e32f32a1746c34",
+  65032
+ ],
+ "pool/main/b/busybox/busybox_1.37.0-6.dsc": [
+  "3ba2c096eef0c391f744f093edbe0df7b21ab118652487cc076818e92cb57e8e",
+  2279
+ ],
+ "pool/main/b/busybox/busybox_1.37.0.orig.tar.bz2": [
+  "3311dff32e746499f4df0d5df04d7eb396382d7e108bb9250e7b519b837043a4",
+  2565764
+ ],
+ "pool/main/b/bzip2/bzip2_1.0.8-6.debian.tar.bz2": [
+  "648ed0dac9a041ba6951e0cca521628aa39947cefee78139f7b934a5dc502095",
+  26991
+ ],
+ "pool/main/b/bzip2/bzip2_1.0.8-6.dsc": [
+  "cd3bfd77254a6b5ef1be144bdc90a0dd374bc8206afd98ba4abf828741b79820",
+  1604
+ ],
+ "pool/main/b/bzip2/bzip2_1.0.8.orig.tar.gz": [
+  "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+  810029
+ ],
+ "pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.debian.tar.xz": [
+  "21fe6ee0491c83d0c34fe52e0e0e423946172eff68262584a0cc8ef880c36b74",
+  36412
+ ],
+ "pool/main/d/db5.3/db5.3_5.3.28+dfsg2-9.dsc": [
+  "045f392c75dffc9d4f3bd44978b90ca8d45b935cf0ae4202bf79a760f2ce07b1",
+  2373
+ ],
+ "pool/main/d/db5.3/db5.3_5.3.28+dfsg2.orig.tar.xz": [
+  "ad41b507415dec8316e828b2230242af2251d2c86eefa3c7aa9ef47c5239ef33",
+  21287688
+ ],
+ "pool/main/d/debianutils/debianutils_5.23.2.dsc": [
+  "471b65deec232bb033f3e3e06d5bf64dac0ced474c6fd61d41538f3f3de876f8",
+  1908
+ ],
+ "pool/main/d/debianutils/debianutils_5.23.2.tar.xz": [
+  "79e524b7526dba2ec5c409d0ee52ebec135815cf5b2907375d444122e0594b69",
+  82376
+ ],
+ "pool/main/e/expat/expat_2.9.0-1~deb13u1.debian.tar.xz": [
+  "0c1575a3dc3d039f9e6751821efcdfd5246e04c6af4939defa01226d94541fba",
+  14348
+ ],
+ "pool/main/e/expat/expat_2.9.0-1~deb13u1.dsc": [
+  "09fe168e2186a2672e077d9fda02287b51fa08f73914fcc425b3307b503df8ff",
+  2157
+ ],
+ "pool/main/e/expat/expat_2.9.0.orig.tar.gz": [
+  "6e8ce7b52ebbaa423c59becc7cf1e6875c42e49228c062ac8123c10e700cec27",
+  8488503
+ ],
+ "pool/main/f/fonts-dejavu/fonts-dejavu_2.37-8.debian.tar.xz": [
+  "2401402245dec8a59fc5f0f8eff76d203a38440797f7f223e1d044e07c2d41fb",
+  13176
+ ],
+ "pool/main/f/fonts-dejavu/fonts-dejavu_2.37-8.dsc": [
+  "219f7f8fba98827caaa296520730171ec230d3090ed8b6d663edb66839b48847",
+  2156
+ ],
+ "pool/main/f/fonts-dejavu/fonts-dejavu_2.37.orig.tar.bz2": [
+  "4b21c5203f792343d5e90ab1cb0cf07e99887218abe3d83cd9a98cea9085e799",
+  12050109
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg-1+deb13u2.debian.tar.xz": [
+  "846873ce93625cb3d21ce7d7714e95dbb10dbac3f5ef3b3173994a10f751f642",
+  45044
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg-1+deb13u2.dsc": [
+  "919a8775c6546c8660f41c276df5bd13c884478ae3adf13379264dfb1b18c5e4",
+  3764
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2demos.tar.xz": [
+  "8775e5ffded1a885ba2ccb3ea0e82c73306a03b764080c3e4c79da15b5c9a28a",
+  342404
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2demos.tar.xz.asc": [
+  "931bfa17e59c0ec7db391160f43977e0907f36ea3c39d7e6063731cd4612dd51",
+  833
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2docs.tar.xz": [
+  "b7b66149bea769e226fd3d6d1eee6160e5b6beb4249b088071434fbe85fd1070",
+  2173852
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg.orig-ft2docs.tar.xz.asc": [
+  "65c66aec6244d247540430b21d3e80b677f1361906347a5be7fad371d46655da",
+  833
+ ],
+ "pool/main/f/freetype/freetype_2.13.3+dfsg.orig.tar.xz": [
+  "686ec73cbf6783b245dd068a09ce807b729ac0f8a46dd70f7867923c32fdf4de",
+  2201416
+ ],
+ "pool/main/f/fribidi/fribidi_1.0.16-1.debian.tar.xz": [
+  "8d1cd7177a436b25ca8153e3dd2b9fb6da411a2c3cb0105eaadf4e42b777da6f",
+  8928
+ ],
+ "pool/main/f/fribidi/fribidi_1.0.16-1.dsc": [
+  "10f003abcad934adde409c94f2780ec9638517dc1cc495b2a1df03a13c1d4315",
+  2004
+ ],
+ "pool/main/f/fribidi/fribidi_1.0.16.orig.tar.xz": [
+  "1b1cde5b235d40479e91be2f0e88a309e3214c8ab470ec8a2744d82a5a9ea05c",
+  1098260
+ ],
+ "pool/main/g/gcc-14/gcc-14_14.2.0-19.debian.tar.xz": [
+  "31cbab4bafa48aa1c540497bd8098cbcf98e673778f927651ed944709f687781",
+  2577016
+ ],
+ "pool/main/g/gcc-14/gcc-14_14.2.0-19.dsc": [
+  "7db1e202cce66617e9134a662c877a3a773de5b612fd52179815877e0ecfb847",
+  47347
+ ],
+ "pool/main/g/gcc-14/gcc-14_14.2.0.orig.tar.gz": [
+  "e162a5ef3f0077ecae598c6556908d2ab80841532df3398072a96a6df6e6aa29",
+  94299633
+ ],
+ "pool/main/g/gdbm/gdbm_1.24-2.debian.tar.xz": [
+  "736d23450674c1bf0b03a2f65b83870b0801bc3747df3099df970c1479b0ab63",
+  16880
+ ],
+ "pool/main/g/gdbm/gdbm_1.24-2.dsc": [
+  "28acecf1cf00240942833c04079a02bb4c199a48faa1f4ca90f0ea9b79dc5841",
+  2466
+ ],
+ "pool/main/g/gdbm/gdbm_1.24.orig.tar.gz": [
+  "695e9827fdf763513f133910bc7e6cfdb9187943a4fec943e57449723d2b8dbf",
+  1195931
+ ],
+ "pool/main/g/gdbm/gdbm_1.24.orig.tar.gz.asc": [
+  "8fb2f87e817ed6bd1d7ef2ab976f6a0046814a5ff28a06c521b796e0d3fd1226",
+  195
+ ],
+ "pool/main/g/git/git_2.47.3-0+deb13u1.debian.tar.xz": [
+  "db44b90ab928d41959f5945a49fcaa101385a4bd085b118b5fd40162a0a84066",
+  793112
+ ],
+ "pool/main/g/git/git_2.47.3-0+deb13u1.dsc": [
+  "41ee783af84774dfab31ff6af54a07f70513dd09914e2d622626f4dfecae0a86",
+  2702
+ ],
+ "pool/main/g/git/git_2.47.3.orig.tar.xz": [
+  "9c2eb1250781b3e5bfef098572d07fdf132d67e6c065e4307332ade9819a1501",
+  7657416
+ ],
+ "pool/main/g/glib2.0/glib2.0_2.84.4-3~deb13u5.debian.tar.xz": [
+  "d8e3603c3780d2cc883d762cf81db9199d8c4c492a82a1a791c117a6d402dbeb",
+  172260
+ ],
+ "pool/main/g/glib2.0/glib2.0_2.84.4-3~deb13u5.dsc": [
+  "2587beb2f5b90511d0c88a7595c1d3b3ea7a5b7e6582713ecae3713864012858",
+  5294
+ ],
+ "pool/main/g/glib2.0/glib2.0_2.84.4.orig-unicode-data.tar.xz": [
+  "c1742461e8c0e9673a3453a3127671169de9cb0138493e5c916f1b989530efcd",
+  660708
+ ],
+ "pool/main/g/glib2.0/glib2.0_2.84.4.orig.tar.xz": [
+  "8a9ea10943c36fc117e253f80c91e477b673525ae45762942858aef57631bb90",
+  5618200
+ ],
+ "pool/main/g/glibc/glibc_2.41-12+deb13u5.debian.tar.xz": [
+  "9f2cc9eaafec40954c7120e593376d6c964f531d596005529409dbaffdba16a6",
+  522972
+ ],
+ "pool/main/g/glibc/glibc_2.41-12+deb13u5.dsc": [
+  "eba607a62d96947f8b7dbef8606d2e0c87f115393105bcf0f5bc1cee882a1e63",
+  7576
+ ],
+ "pool/main/g/glibc/glibc_2.41.orig.tar.xz": [
+  "f24aa441021121a79266f0d75242706cab8843a47901fefe74527491807f1998",
+  20323540
+ ],
+ "pool/main/g/graphite2/graphite2_1.3.14-2+deb13u1.debian.tar.xz": [
+  "105f516b0fa5749e5106aa7f1e76a085558e5a37cb32f78188dd4e29300c3a2b",
+  14784
+ ],
+ "pool/main/g/graphite2/graphite2_1.3.14-2+deb13u1.dsc": [
+  "13cc102b088bfcb7c1130313c7ef48b781b388fe43c5c302d5fb67cb423eef7b",
+  2600
+ ],
+ "pool/main/g/graphite2/graphite2_1.3.14.orig.tar.gz": [
+  "7a3b342c5681921ce2e0c2496509d30b5b078399d5a7bd2358f95166d57d91df",
+  6629829
+ ],
+ "pool/main/h/harfbuzz/harfbuzz_10.2.0-1+deb13u1.debian.tar.xz": [
+  "7694792ba03256931cbd068b9100d5bcca1d63496434af3c30b56babddd01d90",
+  20656
+ ],
+ "pool/main/h/harfbuzz/harfbuzz_10.2.0-1+deb13u1.dsc": [
+  "bdc0f2aa593d42e09a35c1469d2cb9580f0b15bcae4e3a8c4b8ed586c4fb1032",
+  2896
+ ],
+ "pool/main/h/harfbuzz/harfbuzz_10.2.0.orig.tar.xz": [
+  "620e3468faec2ea8685d32c46a58469b850ef63040b3565cde05959825b48227",
+  17957608
+ ],
+ "pool/main/j/jbigkit/jbigkit_2.1-6.1.debian.tar.xz": [
+  "c9ba99e84d18b1affdc97b26b625721ed06b41a92996d9b426b62c0dbe3868cd",
+  9244
+ ],
+ "pool/main/j/jbigkit/jbigkit_2.1-6.1.dsc": [
+  "8dea586c47cb4b2436f77fd33ef4a702b9da936d74de8332a72a8ddbe8124e09",
+  2089
+ ],
+ "pool/main/j/jbigkit/jbigkit_2.1.orig.tar.gz": [
+  "de7106b6bfaf495d6865c7dd7ac6ca1381bd12e0d81405ea81e7f2167263d932",
+  438710
+ ],
+ "pool/main/l/lcms2/lcms2_2.16-2+deb13u2.debian.tar.xz": [
+  "bb72de5dc4164e1023a6d124c57789b6abee866d3b76c878d0771b86fb720de9",
+  12744
+ ],
+ "pool/main/l/lcms2/lcms2_2.16-2+deb13u2.dsc": [
+  "8ff22453843eed5ef7bfb76b4cb2cfe490613337cb197141db658e5195ead9fc",
+  2004
+ ],
+ "pool/main/l/lcms2/lcms2_2.16.orig.tar.gz": [
+  "d873d34ad8b9b4cea010631f1a6228d2087475e4dc5e763eb81acc23d9d45a51",
+  7632822
+ ],
+ "pool/main/l/lerc/lerc_4.0.0+ds-5.debian.tar.xz": [
+  "28ab2b1c19c845cd493e804bb9c43b47f72d5852281ebf832ed68a7576afbf6d",
+  8576
+ ],
+ "pool/main/l/lerc/lerc_4.0.0+ds-5.dsc": [
+  "84de8dac3dd5f5edc005c5c02be58c1f549f9365ad4147c138c85e07d624cc12",
+  2673
+ ],
+ "pool/main/l/lerc/lerc_4.0.0+ds.orig.tar.xz": [
+  "acf855502fd3b950ee78f0b67bc9e9b39316b3526fbf6d8b8b1a9482fb756723",
+  348140
+ ],
+ "pool/main/l/linux-signed-amd64/linux-signed-amd64_6.12.117+1.dsc": [
+  "e9a3048b7a94917264bb8f2a61836c658542fe15c730d9e907750e8dfceaf0eb",
+  10935
+ ],
+ "pool/main/l/linux-signed-amd64/linux-signed-amd64_6.12.117+1.tar.xz": [
+  "d4c198925c56001d03234876916805d433645314999f000ca1a6e494325da735",
+  1120580
+ ],
+ "pool/main/l/linux/linux_6.12.117-1.debian.tar.xz": [
+  "e3f3bec0723f780d9ef2a2b3215aea25d34c61cd884f1f858c9708a846c4f8f9",
+  1999304
+ ],
+ "pool/main/l/linux/linux_6.12.117-1.dsc": [
+  "041c7af261546dbad4ee57ccb237f02a8697b762be34aed2e1617ed49595942a",
+  290418
+ ],
+ "pool/main/l/linux/linux_6.12.117.orig.tar.xz": [
+  "77cf7a48a73aeaa7cf4f94cb6d17f8fe545bf33a5dd8a56d6428db3a54645c74",
+  151928652
+ ],
+ "pool/main/l/lz4/lz4_1.10.0-4.debian.tar.xz": [
+  "8d276c3254182c2c9cf319b9a6504cf257c56b441f37d3db8ad97d33d46a0911",
+  8080
+ ],
+ "pool/main/l/lz4/lz4_1.10.0-4.dsc": [
+  "394c635aa75a21cd5896680e48821c05336645072ae866b2717d53f36b9ba851",
+  1941
+ ],
+ "pool/main/l/lz4/lz4_1.10.0.orig.tar.gz": [
+  "537512904744b35e232912055ccf8ec66d768639ff3abe5788d90d792ec5f48b",
+  387114
+ ],
+ "pool/main/libb/libbsd/libbsd_0.12.2-2.debian.tar.xz": [
+  "36c878a32c1f190ca2cb474de5c6139990a6c029906493d3566770b1ebd569bf",
+  18688
+ ],
+ "pool/main/libb/libbsd/libbsd_0.12.2-2.dsc": [
+  "01eb1d0c896096f9038213f5f00376ecfd1c0d1def21b7042f28ae070e4837e3",
+  2446
+ ],
+ "pool/main/libb/libbsd/libbsd_0.12.2.orig.tar.xz": [
+  "b88cc9163d0c652aaf39a99991d974ddba1c3a9711db8f1b5838af2a14731014",
+  446032
+ ],
+ "pool/main/libb/libbsd/libbsd_0.12.2.orig.tar.xz.asc": [
+  "620dc92f158ebe0a650c0e92214a8121b927276895dc9a1dcaa38f627fa0fcb0",
+  833
+ ],
+ "pool/main/libc/libcap-ng/libcap-ng_0.8.5-4.debian.tar.xz": [
+  "f5d4e7f38bdbca87de77317ce95f973883081370ef257019b484e29e3368a20d",
+  7816
+ ],
+ "pool/main/libc/libcap-ng/libcap-ng_0.8.5-4.dsc": [
+  "a5745b7d68a11068ae5beddcc7fbc94cd87dd81cb2d7495e7d48610603be3526",
+  1710
+ ],
+ "pool/main/libc/libcap-ng/libcap-ng_0.8.5.orig.tar.gz": [
+  "e4be07fdd234f10b866433f224d183626003c65634ed0552b02e654a380244c2",
+  59265
+ ],
+ "pool/main/libc/libcap2/libcap2_2.75-10+deb13u1.debian.tar.xz": [
+  "d375de2f743f112835fc0eef2a9c305c1109371954cf53e109b7f046fe58c1bc",
+  24628
+ ],
+ "pool/main/libc/libcap2/libcap2_2.75-10+deb13u1.dsc": [
+  "cb6af220de216655ec55bb1f5abf3fa8f03e82c9956f120b313056e895c02ea6",
+  2714
+ ],
+ "pool/main/libc/libcap2/libcap2_2.75.orig.tar.xz": [
+  "de4e7e064c9ba451d5234dd46e897d7c71c96a9ebf9a0c445bc04f4742d83632",
+  197868
+ ],
+ "pool/main/libc/libcap2/libcap2_2.75.orig.tar.xz.asc": [
+  "c71b593e7c3160fd7f406641074d93462bbc4906c9243937a0e232f42d5c54d2",
+  833
+ ],
+ "pool/main/libd/libdeflate/libdeflate_1.23-2.debian.tar.xz": [
+  "6d3101de26f30c25e4900fecc3b6da34543771d6014767af29850bc3ff3cbd09",
+  5624
+ ],
+ "pool/main/libd/libdeflate/libdeflate_1.23-2.dsc": [
+  "fbec7154ffff5193ef71c196e1e7348a154b1ed35c2a9ce3ece5fcc947303d77",
+  1743
+ ],
+ "pool/main/libd/libdeflate/libdeflate_1.23.orig.tar.gz": [
+  "1ab18349b9fb0ce8a0ca4116bded725be7dcbfa709e19f6f983d99df1fb8b25f",
+  197519
+ ],
+ "pool/main/libf/libffi/libffi_3.4.8-2.debian.tar.xz": [
+  "f23ac79a19895ebb6bbb539263d0d945ebc2d3e91217a597f5819777f08b401c",
+  11220
+ ],
+ "pool/main/libf/libffi/libffi_3.4.8-2.dsc": [
+  "4424defe3f37c0084f062e03330b2ba3d3f927367c33be455cfacf7f85a78161",
+  1948
+ ],
+ "pool/main/libf/libffi/libffi_3.4.8.orig.tar.gz": [
+  "cbb7f0b3b095dc506387ec1e35b891bfb4891d05b90a495bc69a10f2293f80ff",
+  595051
+ ],
+ "pool/main/libi/libimagequant/libimagequant_2.18.0-1.debian.tar.xz": [
+  "9bc369e864ef871bbff23703cffefa42f6d22bfcc4bf169ac4541f6b9e1e3494",
+  3564
+ ],
+ "pool/main/libi/libimagequant/libimagequant_2.18.0-1.dsc": [
+  "4fed608f269cc67749781cd80d169d0b6d5f51c687de4ff5397589da88aa3f53",
+  2167
+ ],
+ "pool/main/libi/libimagequant/libimagequant_2.18.0.orig.tar.gz": [
+  "790d2593a587f9a27cec6245ee7a212b34b0aa63cac6383e550eda01236be636",
+  382092
+ ],
+ "pool/main/libj/libjpeg-turbo/libjpeg-turbo_2.1.5-4.debian.tar.xz": [
+  "739e7dc22904dccdc5ab105de57a6e4c1515c0e841e68226e6410ff4976e0e91",
+  108128
+ ],
+ "pool/main/libj/libjpeg-turbo/libjpeg-turbo_2.1.5-4.dsc": [
+  "26cbf22aa3b3e327df072513f14a5ddfb4a7b9a3d78c46a5dccfd711c13ac743",
+  2508
+ ],
+ "pool/main/libj/libjpeg-turbo/libjpeg-turbo_2.1.5.orig.tar.gz": [
+  "254f3642b04e309fee775123133c6464181addc150499561020312ec61c1bf7c",
+  2264471
+ ],
+ "pool/main/libm/libmd/libmd_1.1.0-2.debian.tar.xz": [
+  "3b6ff35fc921eb5450fa9bf2d300c9e058e3771f96f8f13f759768fadd53324c",
+  8244
+ ],
+ "pool/main/libm/libmd/libmd_1.1.0-2.dsc": [
+  "46cc951cd6d71bbfeff4522de66f968fb92601ec4cc622b07f6ac0a2a36ac5f0",
+  2280
+ ],
+ "pool/main/libm/libmd/libmd_1.1.0.orig.tar.xz": [
+  "1bd6aa42275313af3141c7cf2e5b964e8b1fd488025caf2f971f43b00776b332",
+  271228
+ ],
+ "pool/main/libm/libmd/libmd_1.1.0.orig.tar.xz.asc": [
+  "402fd3024e43ab975733d09e661804a58ca58697194e4b15216b1217cfe1dadb",
+  833
+ ],
+ "pool/main/libp/libpng1.6/libpng1.6_1.6.48-1+deb13u6.debian.tar.xz": [
+  "26a8f1c2bed971ad68d3549b7cd9b517e8f2ed2f23f75a7ac348452e25c87133",
+  53284
+ ],
+ "pool/main/libp/libpng1.6/libpng1.6_1.6.48-1+deb13u6.dsc": [
+  "6eb8e2cb5d3fdaf0b2381058906d0003c1667295eb4b965c9c653336e61872ae",
+  2286
+ ],
+ "pool/main/libp/libpng1.6/libpng1.6_1.6.48.orig.tar.gz": [
+  "b17e99026055727e8cba99160c3a9a7f9af788e9f786daeadded5a42243f1dd0",
+  1572923
+ ],
+ "pool/main/libs/libselinux/libselinux_3.8.1-1.debian.tar.xz": [
+  "1af25952374f083cf3d6d0edd5beb938f2e53c30eb404afa1e32fcd1cb127db7",
+  37812
+ ],
+ "pool/main/libs/libselinux/libselinux_3.8.1-1.dsc": [
+  "e430b782a396e266f86c32fa779efadebfd40e6a0d10ddbd786fc47905f723b9",
+  3013
+ ],
+ "pool/main/libs/libselinux/libselinux_3.8.1.orig.tar.gz": [
+  "ec2d2789f931152d21c1db1eb4bc202ce4eccede34d9be9e360e3b45243cee2c",
+  204411
+ ],
+ "pool/main/libs/libselinux/libselinux_3.8.1.orig.tar.gz.asc": [
+  "7f983714a780d89f7677e7ba140ce29974022b8ba225f60246b6c33de1477dd6",
+  833
+ ],
+ "pool/main/libw/libwebp/libwebp_1.5.0-0.1.debian.tar.xz": [
+  "0dc0e727dc5f5e04ddd41b482f964626e92658099981b57ddd156b530ae01826",
+  11284
+ ],
+ "pool/main/libw/libwebp/libwebp_1.5.0-0.1.dsc": [
+  "2e7be6f202ebfaac738278bebc10b151768aef60857e63734018ced4d59b9c9a",
+  2865
+ ],
+ "pool/main/libw/libwebp/libwebp_1.5.0.orig.tar.gz": [
+  "7d6fab70cf844bf6769077bd5d7a74893f8ffd4dfb42861745750c63c2a5c92c",
+  4267494
+ ],
+ "pool/main/libw/libwebp/libwebp_1.5.0.orig.tar.gz.asc": [
+  "1383ff0b093f57d65f5a902e1bc51c550795ce4713b38712c60bb9151e15dcd6",
+  833
+ ],
+ "pool/main/libx/libxau/libxau_1.0.11-1.diff.gz": [
+  "0af3f94102f73c585c48a6b17f54c92e154f6b560a061871d437bd720edd5314",
+  22671
+ ],
+ "pool/main/libx/libxau/libxau_1.0.11-1.dsc": [
+  "6058ab58b243ae2b175eee067b868f37b74cd4e8cc40b90607ce6d9ee99c50f9",
+  2213
+ ],
+ "pool/main/libx/libxau/libxau_1.0.11.orig.tar.gz": [
+  "3a321aaceb803577a4776a5efe78836eb095a9e44bbc7a465d29463e1a14f189",
+  404973
+ ],
+ "pool/main/libx/libxau/libxau_1.0.11.orig.tar.gz.asc": [
+  "72320a0c036cc2d36bebdd7d279c402620e2f3553f639581dfb23736803ce258",
+  358
+ ],
+ "pool/main/libx/libxcb/libxcb_1.17.0-2.diff.gz": [
+  "c5b33b67a61d0d1c1b624bf88a8150f4be1ba9b46e855e38f03a8f73858af558",
+  28069
+ ],
+ "pool/main/libx/libxcb/libxcb_1.17.0-2.dsc": [
+  "b2728d156f79d2e757e7378cfcefca52bd570739d2efffa87e1aaeaf4f21de3a",
+  5318
+ ],
+ "pool/main/libx/libxcb/libxcb_1.17.0.orig.tar.gz": [
+  "2c69287424c9e2128cb47ffe92171e10417041ec2963bceafb65cb3fcf8f0b85",
+  661593
+ ],
+ "pool/main/libx/libxcrypt/libxcrypt_4.4.38-1.debian.tar.xz": [
+  "6b87bcb5325e417ab3f4c01c364233444b4c9008a69ec1d6fababb3f6e693a5e",
+  8512
+ ],
+ "pool/main/libx/libxcrypt/libxcrypt_4.4.38-1.dsc": [
+  "feba1874a84616791c1c17f9a290c9e97562b2904b3b0200edc82a2db54f3f07",
+  1573
+ ],
+ "pool/main/libx/libxcrypt/libxcrypt_4.4.38.orig.tar.xz": [
+  "6a275a356622c64ba9f693892215dbb399c003a7a4afeed9c4c74070eaab20f4",
+  394216
+ ],
+ "pool/main/libx/libxdmcp/libxdmcp_1.1.5-1.diff.gz": [
+  "7ec2e7da28c38723aa115ce2bd18389f7d73e716b0f50bec9e6e0d1b24f19954",
+  9764
+ ],
+ "pool/main/libx/libxdmcp/libxdmcp_1.1.5-1.dsc": [
+  "d4a124405528eba3cf8794cc4fb8c4339ad74e79dd916fc0565b3a30c9fc1fe3",
+  2331
+ ],
+ "pool/main/libx/libxdmcp/libxdmcp_1.1.5.orig.tar.gz": [
+  "31a7abc4f129dcf6f27ae912c3eedcb94d25ad2e8f317f69df6eda0bc4e4f2f3",
+  442597
+ ],
+ "pool/main/libx/libxdmcp/libxdmcp_1.1.5.orig.tar.gz.asc": [
+  "0c7666da02d66ab785584cd16a6f9324f0d949555734e70b3b1385e525c7860b",
+  833
+ ],
+ "pool/main/libz/libzstd/libzstd_1.5.7+dfsg-1.debian.tar.xz": [
+  "5e88424d919941291f79e1bfada6cb1a6f748671d9de7d4b7d931f361f183a15",
+  23036
+ ],
+ "pool/main/libz/libzstd/libzstd_1.5.7+dfsg-1.dsc": [
+  "8f6ab97fa772d921334e50fa5756a0951e23c718dc913e43a228f28c1a23adf9",
+  2371
+ ],
+ "pool/main/libz/libzstd/libzstd_1.5.7+dfsg.orig.tar.xz": [
+  "0c092ef267edce57ba7f3f2645c861f72eaf5e76273c6c3632869423464b90a5",
+  1834780
+ ],
+ "pool/main/n/ncurses/ncurses_6.5+20250216-2.debian.tar.xz": [
+  "546930a8992ae3325d8c38378f290265d969cf6333cfae9648ac6d69e1e8a8a6",
+  50420
+ ],
+ "pool/main/n/ncurses/ncurses_6.5+20250216-2.dsc": [
+  "00539cc2bc6bb84be1b8a8a5decf606682e14b6f39b76b9aa090e65d2c2d4580",
+  3890
+ ],
+ "pool/main/n/ncurses/ncurses_6.5+20250216.orig.tar.gz": [
+  "b37baafa436e7133bb12a185cb8f60e1599b1947e9f0181c76f3190acf28b6eb",
+  3774714
+ ],
+ "pool/main/n/ncurses/ncurses_6.5+20250216.orig.tar.gz.asc": [
+  "64f4d17923322176c44079f18f170e2164a59d551d7e4e9c1a6e4eebedc5dd6f",
+  729
+ ],
+ "pool/main/o/openjpeg2/openjpeg2_2.5.3-2.1~deb13u2.debian.tar.xz": [
+  "a9d861cd8f22249876a589b56ebcceed101a0ea17155258f3d778de13b619441",
+  16136
+ ],
+ "pool/main/o/openjpeg2/openjpeg2_2.5.3-2.1~deb13u2.dsc": [
+  "7c4f7083a180f1c509c87b39dd017b857468819c7a37d188b9d269624547f58f",
+  2603
+ ],
+ "pool/main/o/openjpeg2/openjpeg2_2.5.3.orig.tar.xz": [
+  "3100f0316e922630112cf6d72c0c20776896e64ad7eab72c2f713c460287eb92",
+  1393716
+ ],
+ "pool/main/o/openssl/openssl_3.5.9-1~deb13u1.debian.tar.xz": [
+  "7d5158a87cd24641316b050de419be4ebddb1f180afd7ebaa3bc990036c38ec6",
+  54612
+ ],
+ "pool/main/o/openssl/openssl_3.5.9-1~deb13u1.dsc": [
+  "b038dfab5ee111242b7439e07c820d228519273e7fd1f514014b039e929aad9f",
+  2707
+ ],
+ "pool/main/o/openssl/openssl_3.5.9.orig.tar.gz": [
+  "603f5602e2eef00d77fbd429d34dcd5822bb301757a1bc9cdb24c670f1eb859a",
+  53279637
+ ],
+ "pool/main/o/openssl/openssl_3.5.9.orig.tar.gz.asc": [
+  "bdccf2057a7c4ae377b40e832cb8c632ae8b532d4fb64cc7b843066eee748f89",
+  931
+ ],
+ "pool/main/p/pcre2/pcre2_10.46-1~deb13u3.diff.gz": [
+  "28734c85365f431a4494c2efe2cdb42ed432673f962e421826f3c3b7aa76c4cf",
+  20405
+ ],
+ "pool/main/p/pcre2/pcre2_10.46-1~deb13u3.dsc": [
+  "5f317534eff1e33f0a5690a866ba2f2c9399c60ce9b74c89039d4de372420c5c",
+  2406
+ ],
+ "pool/main/p/pcre2/pcre2_10.46.orig.tar.gz": [
+  "8d28d7f2c3b970c3a4bf3776bcbb5adfc923183ce74bc8df1ebaad8c1985bd07",
+  2718545
+ ],
+ "pool/main/p/pillow/pillow_11.1.0-5+deb13u4.debian.tar.xz": [
+  "999159999b639d23bbf44d65ec9531b9178a1f817960b2eb800d5d4928323f5e",
+  20572
+ ],
+ "pool/main/p/pillow/pillow_11.1.0-5+deb13u4.dsc": [
+  "74032aba383e276666898f3b1b3b8ea0f777236fedc191f873e7f3a2391a2e46",
+  2375
+ ],
+ "pool/main/p/pillow/pillow_11.1.0.orig.tar.xz": [
+  "0fc52818220b9c2208e635d495f6819826607a352c42d0b9524f51f2b8a1a82a",
+  36871396
+ ],
+ "pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5.debian.tar.xz": [
+  "a51f456e654ce2c9b40cc1db8005e5041cdb0b2c3aa96ab0871c49fe95280366",
+  299640
+ ],
+ "pool/main/p/python3.13/python3.13_3.13.5-2+deb13u5.dsc": [
+  "4be84e20fb902354fa86955e2fbea6e8bdbd158f54833423488308a9b3532662",
+  4298
+ ],
+ "pool/main/p/python3.13/python3.13_3.13.5.orig.tar.xz": [
+  "93e583f243454e6e9e4588ca2c2662206ad961659863277afcdb96801647d640",
+  22856016
+ ],
+ "pool/main/p/python3.13/python3.13_3.13.5.orig.tar.xz.asc": [
+  "da6e013d98dcf8fc6696cdb2872b0051fc8fdeb632f73ef9f54d7b5a68647401",
+  963
+ ],
+ "pool/main/r/raqm/raqm_0.10.2-1.debian.tar.xz": [
+  "a29db11cb3c6eb7d94906b469e2ddf58f453d4fb6ee7a95c41589ff967b51aa0",
+  4332
+ ],
+ "pool/main/r/raqm/raqm_0.10.2-1.dsc": [
+  "74d7ceca672b8e3a3b65cb1d5ce6eb46fac1f1f22e079dbfa98d4fa3645e4a58",
+  1815
+ ],
+ "pool/main/r/raqm/raqm_0.10.2.orig.tar.xz": [
+  "3e936f2c4e585c3168dbe121fcb7d6c55702027c68e491076381da5c4060559c",
+  216932
+ ],
+ "pool/main/r/readline/readline_8.2-6.debian.tar.xz": [
+  "d1cf806644dbce298cf929f1cc9b3af5a50cd7db97b6f69db280c1eb2f544376",
+  38396
+ ],
+ "pool/main/r/readline/readline_8.2-6.dsc": [
+  "6f94c7144d6b6b1ff88aaebd81480e87f8773b7638031782aac12ef93ffd2e71",
+  2810
+ ],
+ "pool/main/r/readline/readline_8.2.orig.tar.gz": [
+  "3feb7171f16a84ee82ca18a36d7b9be109a52c04f492a053331d7d1095007c35",
+  3043952
+ ],
+ "pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.debian.tar.xz": [
+  "59d33bc436258603702bb051d645743ab03612b82f79e7c7d638c65127c21261",
+  37084
+ ],
+ "pool/main/s/sqlite3/sqlite3_3.46.1-7+deb13u2.dsc": [
+  "46e1eec171e11108fc436e45309b635b601029726b6ffd3bf435bb474e511638",
+  2673
+ ],
+ "pool/main/s/sqlite3/sqlite3_3.46.1.orig-www.tar.xz": [
+  "648df41a8e532882b1905df45919aae4bafaf74c455f66bc86f1f52f45c8b8f0",
+  5861820
+ ],
+ "pool/main/s/sqlite3/sqlite3_3.46.1.orig.tar.xz": [
+  "d0cdd2ece271b29e7ce18095745d892517ee26d0f270065b3a25c2e9eb11639c",
+  8456776
+ ],
+ "pool/main/s/syslinux/syslinux_6.04~git20190206.bf6db5b4+dfsg1-3.1.debian.tar.xz": [
+  "f2bb2987dd56739500f3157c79532c0fa6d3c2740426f6b222cfb1642bb08f27",
+  44624
+ ],
+ "pool/main/s/syslinux/syslinux_6.04~git20190206.bf6db5b4+dfsg1-3.1.dsc": [
+  "1fdf50a82ae674d6348e84cfb6bf31e6f337cad86093ebe9d93eabfa92cbcfea",
+  2270
+ ],
+ "pool/main/s/syslinux/syslinux_6.04~git20190206.bf6db5b4+dfsg1.orig.tar.xz": [
+  "46169f43dabb5f6cb33a3f6fb79a61008179326756481845c0a42d429d0c5bee",
+  3164384
+ ],
+ "pool/main/t/tiff/tiff_4.7.0-3+deb13u3.debian.tar.xz": [
+  "c0cbcb717e20a69964bfa7471cbb0137dd39a451434932972bc7fbcdb86345f8",
+  28212
+ ],
+ "pool/main/t/tiff/tiff_4.7.0-3+deb13u3.dsc": [
+  "51cdbd32322b5d35ef35677ace1cb7cd6591325da4ecd470ec6ccefab47d6a29",
+  2442
+ ],
+ "pool/main/t/tiff/tiff_4.7.0.orig.tar.bz2": [
+  "2b8b5c4e79cb2a4651796602e45d6179b7f18bc283feab417b8e881ef7e81862",
+  2111254
+ ],
+ "pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.debian.tar.xz": [
+  "5b327ccd22f0f4ed28a389870aa51d04ecedb8693e52a1d122850f2b3188cbf6",
+  107604
+ ],
+ "pool/main/u/util-linux/util-linux_2.41.5-0+deb13u1.dsc": [
+  "43e9b2cbebd10fdc598c4ad10217c8202c28de53af6eafc892c8e9b5cbf3a3a5",
+  4988
+ ],
+ "pool/main/u/util-linux/util-linux_2.41.5.orig.tar.xz": [
+  "f586e35d320ff537aab3ffeca37e9ecd482ccbe013590db4429a414d8aa6a728",
+  9474992
+ ],
+ "pool/main/x/xxhash/xxhash_0.8.3-2.debian.tar.xz": [
+  "13824bfb2b2367225dfe3090d0ae050614f1c470a47db7232a2e9d4b2b14ad31",
+  5144
+ ],
+ "pool/main/x/xxhash/xxhash_0.8.3-2.dsc": [
+  "9d1f7aaace7871fbdb8775d756c6eaca84e6ad5d8e9c6ac465b7e0adc06ff90c",
+  1969
+ ],
+ "pool/main/x/xxhash/xxhash_0.8.3.orig.tar.gz": [
+  "aae608dfe8213dfd05d909a57718ef82f30722c392344583d3f39050c7f29a80",
+  1147630
+ ],
+ "pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.debian.tar.xz": [
+  "7dfcff43a8035561c4860a4893f7cf9de5e977e79a90aee4d101053e21912cb0",
+  28044
+ ],
+ "pool/main/x/xz-utils/xz-utils_5.8.1-1+deb13u2.dsc": [
+  "f02574465dcb7da3d5b7bdfc20ea350248c3371b0df36bb005152af80d61cdfc",
+  2562
+ ],
+ "pool/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz": [
+  "0b54f79df85912504de0b14aec7971e3f964491af1812d83447005807513cd9e",
+  1461872
+ ],
+ "pool/main/x/xz-utils/xz-utils_5.8.1.orig.tar.xz.asc": [
+  "4138f4ceca1aa7fd2085fb15a23f6d495d27bca6d3c49c429a8520ea622c27ae",
+  833
+ ],
+ "pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.debian.tar.xz": [
+  "4e99de80447700cf16ecf8ed3e77fabb39f085a5fffc66713466ccf07397cc04",
+  17836
+ ],
+ "pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1-1+deb13u1.dsc": [
+  "7954224611bd043d62c094abf81cefcf9d97276479fc495767fcbc92cc6552f2",
+  3271
+ ],
+ "pool/main/z/zlib/zlib_1.3.dfsg+really1.3.1.orig.tar.gz": [
+  "60dd315c07f616887caa029408308a018ace66e3d142726a97db164b3b8f69fb",
+  1325737
+ ]
+}

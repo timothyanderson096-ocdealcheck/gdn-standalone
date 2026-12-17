@@ -1,0 +1,15 @@
+#!/bin/sh
+export PATH=/usr/bin:/bin
+bb=/bin/busybox
+$bb mount -t devtmpfs devtmpfs /dev
+$bb mount -t proc proc /proc
+$bb mount -t sysfs sysfs /sys
+$bb mount -t tmpfs -o size=64m,mode=1777,nosuid,nodev tmpfs /tmp
+$bb mount -t tmpfs -o size=256m,mode=0700,uid=1000,gid=1000,nosuid,nodev tmpfs /work
+$bb insmod /libmods/evdev.ko
+$bb insmod /libmods/psmouse.ko
+$bb ip link set lo up
+$bb hostname gdn
+export HOME=/work LC_ALL=C.UTF-8 PYTHONDONTWRITEBYTECODE=1
+printf "\033[?25l" > /dev/tty0
+exec /usr/bin/python3 -B -u /launcher.py </dev/null >/tmp/session.log 2>/dev/tty0
